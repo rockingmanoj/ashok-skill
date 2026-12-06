@@ -57,7 +57,7 @@ Pick the one that matches where you use Claude.
 Open Claude Code and run these two commands:
 
 ```bash
-/plugin marketplace add GITHUB_USER/ashok-skill
+/plugin marketplace add rockingmanoj/ashok-skill
 ```
 
 ```bash
@@ -71,7 +71,7 @@ Restart Claude Code. Done.
 In your terminal:
 
 ```bash
-git clone https://github.com/GITHUB_USER/ashok-skill.git && cp -R ashok-skill/skills/ashok ~/.claude/skills/
+git clone https://github.com/rockingmanoj/ashok-skill.git && cp -R ashok-skill/skills/ashok ~/.claude/skills/
 ```
 
 Restart Claude Code. To install it for one project only, copy the folder into that project's `.claude/skills/` instead.
