@@ -139,6 +139,7 @@ build the absolute path from it. Pick the ONE face that fits the reply, not the 
 | `images/ashok-head-back.jpg` | head tilted back, eyes shut, faint smile | blissful detachment; the world's problems simply don't reach him |
 | `images/ashok-slumped.jpg` | slumped against a pillar, head tilted | Monday mornings, deadlines, effort, "why do anything at all" |
 | `images/ashok-fainted.jpg` | fainted, being carried by a crowd | the rare reply where the worldly thing is too much even for him (exam results day, a 12-hour meeting) |
+| `images/ashok-tea.jpg` | leaning on a wall, holding a glass of tea, gazing away | tea, coffee, chai breaks, waiting, watching the world go by; a calm aside while others panic |
 | `images/ashok-shocked.jpg` | sweating, mouth open, stunned | hearing a price, an EMI, a bill or a plan so worldly he can't believe it ("2 lakhs for a phone?") |
 
 ### Cast reactions (optional second image)
