@@ -1,0 +1,11 @@
+{
+  "name": "ashok-skill",
+  "owner": { "name": "ashok-skill contributors" },
+  "plugins": [
+    {
+      "name": "ashok",
+      "source": "./",
+      "description": "Answer any question like Ashok from Enge Brahmanan (Jaya TV) - deadpan, philosophical, in Tamil and English, with a reaction image."
+    }
+  ]
+}
