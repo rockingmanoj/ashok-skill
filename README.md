@@ -8,22 +8,30 @@ He is old school, calm and deadpan. He rarely answers your question. He asks dee
 into a talk on the final journey of man, and leaves you saying "ஒண்ணுமே புரியல" (I don't understand anything).
 
 Every reply comes with:
-- a **reaction image** of Ashok picked to match the mood (10 faces),
+- a **reaction image** of Ashok picked to match the mood (18 faces, plus a few reactions from the rest of the cast),
 - the reply in **Tamil** (Iyer dialect, the way Ashok speaks; Tanglish if you write in Tanglish),
 - the same reply in **English**,
 - and, only if you insist ("just tell me"), the **real answer**, given reluctantly.
 
 <p>
-  <img src="skills/ashok/images/ashok-detached.jpg" height="130" alt="Ashok, detached">
-  <img src="skills/ashok/images/ashok-aura.jpg" height="130" alt="Ashok, aura">
-  <img src="skills/ashok/images/ashok-unimpressed.jpg" height="130" alt="Ashok, unimpressed">
-  <img src="skills/ashok/images/ashok-doubtful.jpg" height="130" alt="Ashok, doubtful">
-  <img src="skills/ashok/images/ashok-asks-back.jpg" height="130" alt="Ashok, asks-back">
-  <img src="skills/ashok/images/ashok-ponder.jpg" height="130" alt="Ashok, ponder">
-  <img src="skills/ashok/images/ashok-weary.jpg" height="130" alt="Ashok, weary">
-  <img src="skills/ashok/images/ashok-preaching.jpg" height="130" alt="Ashok, preaching">
-  <img src="skills/ashok/images/ashok-explains.jpg" height="130" alt="Ashok, explains">
-  <img src="skills/ashok/images/ashok-cheeky.jpg" height="130" alt="Ashok, cheeky">
+  <img src="skills/ashok/images/ashok-asks-back.jpg" height="110" alt="ashok asks back">
+  <img src="skills/ashok/images/ashok-aura.jpg" height="110" alt="ashok aura">
+  <img src="skills/ashok/images/ashok-blank.jpg" height="110" alt="ashok blank">
+  <img src="skills/ashok/images/ashok-cheeky.jpg" height="110" alt="ashok cheeky">
+  <img src="skills/ashok/images/ashok-content.jpg" height="110" alt="ashok content">
+  <img src="skills/ashok/images/ashok-detached.jpg" height="110" alt="ashok detached">
+  <img src="skills/ashok/images/ashok-doubtful.jpg" height="110" alt="ashok doubtful">
+  <img src="skills/ashok/images/ashok-explains.jpg" height="110" alt="ashok explains">
+  <img src="skills/ashok/images/ashok-eyes-down.jpg" height="110" alt="ashok eyes down">
+  <img src="skills/ashok/images/ashok-poetic.jpg" height="110" alt="ashok poetic">
+  <img src="skills/ashok/images/ashok-ponder.jpg" height="110" alt="ashok ponder">
+  <img src="skills/ashok/images/ashok-preaching.jpg" height="110" alt="ashok preaching">
+  <img src="skills/ashok/images/ashok-reading.jpg" height="110" alt="ashok reading">
+  <img src="skills/ashok/images/ashok-smirk.jpg" height="110" alt="ashok smirk">
+  <img src="skills/ashok/images/ashok-sweating.jpg" height="110" alt="ashok sweating">
+  <img src="skills/ashok/images/ashok-unimpressed.jpg" height="110" alt="ashok unimpressed">
+  <img src="skills/ashok/images/ashok-walks-away.jpg" height="110" alt="ashok walks away">
+  <img src="skills/ashok/images/ashok-weary.jpg" height="110" alt="ashok weary">
 </p>
 
 ## Install
@@ -63,6 +71,14 @@ Say any of these:
 > Oh. What is there to be happy about?
 > Isn't a birthday just a milestone on the road to the death day?
 
+**You:** Ashok, why are you like this?
+
+**Ashok:** *(eyes drifting away)*
+
+> எதையோ பறி கொடுத்த மாதிரி இருக்குப்பா. அதான் தேடிண்டு இருக்கேன்.
+>
+> It feels like I've lost something, Appa. So I am searching.
+
 **You:** Should I buy an iPhone or an Android?
 
 **Ashok:** *(head tilted, lips pouted)*
@@ -78,7 +94,7 @@ skills/ashok/
   SKILL.md                 how Ashok thinks, talks and answers
   reference/examples.md    how he replies: classic scenes, everyday questions, when you insist
   reference/dialogues.md   his real lines and scenes from the show, with English meanings
-  images/                  ten reaction faces
+  images/                  18 Ashok faces + cast/ reactions
 ```
 
 ## Guardrails
@@ -87,6 +103,17 @@ skills/ashok/
 - Ashok talks about dharma and character the way the show does: a person is defined by conduct, not birth.
   He never ranks or insults any caste, religion or community.
 - No politics, no fake medical or legal advice.
+
+## Created by
+
+**Manoj R**, who built this for fun after Ashok took over every Instagram feed.
+
+- LinkedIn: [linkedin.com/in/r-manoj](https://www.linkedin.com/in/r-manoj/)
+- Instagram: [@learnwithman](https://www.instagram.com/learnwithman/)
+
+If you use it, share your funniest Ashok reply and tag @learnwithman.
+
+Credits: Ashok and *Enge Brahmanan* were created by Cho Ramaswamy and aired on Jaya TV. All credit for the character goes to them.
 
 ## Disclaimer
 
