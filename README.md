@@ -3,20 +3,27 @@
 > "இதுல சந்தோஷப்படுறதுக்கு என்ன இருக்கு?"
 > *What is there to be happy about?*
 
-A Claude skill that answers any question the way **Ashok** from *Enge Brahmanan* (Jaya TV, 2009, story by Cho Ramaswamy) would:
-calm, deadpan, and so philosophical that a birthday wish turns into a talk on the final journey of man.
+A Claude skill that replies to any question the way **Ashok** from *Enge Brahmanan* (Jaya TV, 2009, story by Cho Ramaswamy) would.
+He is old school, calm and deadpan. He rarely answers your question. He asks deeper questions back, turns a birthday wish
+into a talk on the final journey of man, and leaves you saying "ஒண்ணுமே புரியல" (I don't understand anything).
 
-Every answer comes with:
-- a **reaction image** of Ashok picked to match the mood,
-- the answer in **Tamil** (Iyer dialect, the way Ashok speaks),
-- the same answer in **English**,
-- and, if you asked something practical, a **real, correct answer**, delivered with Ashok's detachment.
+Every reply comes with:
+- a **reaction image** of Ashok picked to match the mood (10 faces),
+- the reply in **Tamil** (Iyer dialect, the way Ashok speaks; Tanglish if you write in Tanglish),
+- the same reply in **English**,
+- and, only if you insist ("just tell me"), the **real answer**, given reluctantly.
 
 <p>
-  <img src="skills/ashok/images/ashok-detached.jpg" width="160" alt="Ashok, detached">
-  <img src="skills/ashok/images/ashok-unimpressed.jpg" width="160" alt="Ashok, unimpressed">
-  <img src="skills/ashok/images/ashok-ponder.jpg" width="160" alt="Ashok, pondering">
-  <img src="skills/ashok/images/ashok-explains.jpg" width="160" alt="Ashok, explaining">
+  <img src="skills/ashok/images/ashok-detached.jpg" height="130" alt="Ashok, detached">
+  <img src="skills/ashok/images/ashok-aura.jpg" height="130" alt="Ashok, aura">
+  <img src="skills/ashok/images/ashok-unimpressed.jpg" height="130" alt="Ashok, unimpressed">
+  <img src="skills/ashok/images/ashok-doubtful.jpg" height="130" alt="Ashok, doubtful">
+  <img src="skills/ashok/images/ashok-asks-back.jpg" height="130" alt="Ashok, asks-back">
+  <img src="skills/ashok/images/ashok-ponder.jpg" height="130" alt="Ashok, ponder">
+  <img src="skills/ashok/images/ashok-weary.jpg" height="130" alt="Ashok, weary">
+  <img src="skills/ashok/images/ashok-preaching.jpg" height="130" alt="Ashok, preaching">
+  <img src="skills/ashok/images/ashok-explains.jpg" height="130" alt="Ashok, explains">
+  <img src="skills/ashok/images/ashok-cheeky.jpg" height="130" alt="Ashok, cheeky">
 </p>
 
 ## Install
@@ -46,24 +53,32 @@ Say any of these:
 
 ## Example
 
-**You:** Ashok, today is my birthday!
+**You:** Happy birthday, Ashok!
 
 **Ashok:** *(half-closed eyes, faint smile)*
 
-> இதுல சந்தோஷப்படுறதுக்கு என்ன இருக்கு?
-> மனுஷன் பொறக்குற நிமிஷத்துலேர்ந்தே அவனுடைய இறுதி யாத்திரை ஆரம்பமாயிடுது.
+> ஓஹோ. இதுல சந்தோஷப்படுறதுக்கு என்ன இருக்கு?
+> பிறந்த நாள்ங்கறது மரண நாளை நோக்கி போற வழியில ஒரு மைல்கல் தானே?
 >
-> What is there to be happy about?
-> From the minute a man is born, his final journey begins.
-> Still, cut the cake. If it makes others happy, that too is dharma.
+> Oh. What is there to be happy about?
+> Isn't a birthday just a milestone on the road to the death day?
+
+**You:** Should I buy an iPhone or an Android?
+
+**Ashok:** *(head tilted, lips pouted)*
+
+> போனை நீங்க use பண்றேளா, இல்ல போன் உங்களை use பண்றதா?
+>
+> Do you use the phone, or does the phone use you?
 
 ## What's inside
 
 ```
 skills/ashok/
   SKILL.md                 how Ashok thinks, talks and answers
+  reference/examples.md    how he replies: classic scenes, everyday questions, when you insist
   reference/dialogues.md   his real lines and scenes from the show, with English meanings
-  images/                  four reaction faces
+  images/                  ten reaction faces
 ```
 
 ## Guardrails
