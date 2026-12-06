@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashok Mode – Jaya TV Ashok (Enge Brahmanan) Claude Skill</title>
+<meta name="description" content="Ask anything, get a reply from Jaya TV's Ashok of Enge Brahmanan: deadpan philosophy in Tamil and English, with a reaction face. Free Claude skill.">
+<meta name="keywords" content="Ashok, Kissa Ashok, Ashok Enge Brahmanan, Jaya TV Enge Brahmanan, Jaya TV Ashok, Jaya TV comedy, Depression Ashok, Enge Brahmanan serial, Cho Ramaswamy, Tamil comedy, Tamil meme, Claude skill, Claude Code plugin">
+<meta name="author" content="Manoj R">
+<link rel="canonical" href="https://rockingmanoj.github.io/ashok-skill/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rockingmanoj.github.io/ashok-skill/">
+<meta property="og:title" content="Ask Ashok anything. He will not answer.">
+<meta property="og:description" content="Jaya TV's Enge Brahmanan Ashok, now inside Claude. Tamil + English replies, 26 reaction faces. Free and open source.">
+<meta property="og:image" content="https://rockingmanoj.github.io/ashok-skill/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5a1414">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%235a1414'/><rect x='18' y='34' width='64' height='7' rx='3.5' fill='%23f4ead8'/><rect x='18' y='47' width='64' height='7' rx='3.5' fill='%23f4ead8'/><rect x='18' y='60' width='64' height='7' rx='3.5' fill='%23f4ead8'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Hind+Madurai:wght@400;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wall:#f1d98f; --wall-deep:#e7c56a; --maroon:#5a1414; --maroon-2:#7a1f1c; --ash:#f7f1e6;
+  --ink:#24160f; --muted:#6b5546; --leaf:#2f5d3a; --line:rgba(36,22,15,.14);
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,sans-serif; --ta:"Hind Madurai","Noto Sans Tamil",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;overflow-x:hidden;font-family:var(--sans);color:var(--ink);background:var(--ash);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.ta{font-family:var(--ta)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--maroon-2)}
+h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0}
+h2{font-size:clamp(2rem,4.2vw,3.1rem);font-weight:700;letter-spacing:-.01em}
+section{padding:96px 0;scroll-margin-top:60px}
+.mark-img{width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:2px solid var(--ash)}
+.mark{position:relative;width:30px;height:30px;border-radius:9px;background:var(--ash);display:grid;align-content:center;gap:3px;padding:0 6px}
+.mark i{display:block;height:3px;border-radius:3px;background:var(--maroon)}
+.mark b{position:absolute;left:50%;bottom:4px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#c8202a}
+.lede{font-size:1.15rem;color:var(--muted);max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:.5em;font:600 1rem var(--sans);padding:.9em 1.4em;border-radius:999px;border:2px solid var(--maroon);text-decoration:none;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-solid{background:var(--maroon);color:var(--ash);box-shadow:0 6px 0 #320a0a}
+.btn-solid:hover{box-shadow:0 8px 0 #320a0a}
+.btn-ghost{background:transparent;color:var(--maroon)}
+/* vibhuti stripes motif */
+.stripes{display:grid;gap:7px;width:120px}
+.stripes i{display:block;height:7px;border-radius:7px;background:var(--ash);opacity:.95}
+.stripes.dark i{background:var(--maroon);opacity:.85}
+
+/* NAV */
+nav.top{position:sticky;top:0;z-index:20;background:rgba(90,20,20,.96);backdrop-filter:blur(6px);color:var(--ash)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-weight:700;font-size:1.15rem;text-decoration:none}
+nav.top ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:.92rem}
+nav.top ul a{text-decoration:none;opacity:.85}nav.top ul a:hover{opacity:1}
+.nav-cta{background:var(--ash);color:var(--maroon);padding:.45em 1em;border-radius:999px;font-weight:600;text-decoration:none;font-size:.9rem}
+@media (max-width:820px){nav.top ul{display:none}}
+
+/* HERO */
+.hero{background:
+  radial-gradient(1200px 500px at 85% 10%,rgba(255,255,255,.35),transparent 60%),
+  linear-gradient(180deg,var(--wall),var(--wall-deep));position:relative;overflow:hidden;padding:72px 0 88px}
+.hero::before{content:"";position:absolute;inset:0 0 auto 0;height:28px;background:repeating-linear-gradient(90deg,var(--maroon) 0 38px,var(--maroon-2) 38px 76px);opacity:.9}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5.2rem);font-weight:900;letter-spacing:-.02em;margin:14px 0 6px}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--maroon)}
+.hero .h1b{font-family:var(--serif);font-size:clamp(1.2rem,2.2vw,1.6rem);color:var(--muted);font-weight:500;margin:0 0 24px}
+.hero .quote-ta{font-size:1.35rem;font-weight:600;color:var(--maroon);margin:0}
+.hero .quote-en{font-style:italic;color:var(--muted);margin:2px 0 22px}
+.hero .sub{max-width:540px;font-size:1.05rem;margin:0 0 28px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:16px}
+.hero small{display:block;color:var(--muted);font-size:.85rem}
+
+/* TV + chat */
+.tv{background:#2a1a12;border-radius:28px;padding:18px 18px 54px;box-shadow:0 30px 60px -20px rgba(60,20,10,.55),inset 0 0 0 3px #3d281c;position:relative}
+.tv::after{content:"";position:absolute;bottom:18px;right:28px;width:18px;height:18px;border-radius:50%;background:#7a5a3d;box-shadow:-30px 0 0 #7a5a3d}
+.tv .label{position:absolute;bottom:18px;left:26px;font:500 .72rem var(--mono);color:#c9a97a;letter-spacing:.12em}
+.screen{background:#0f0d0b;border-radius:16px;overflow:hidden;position:relative}
+.screen::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px);mix-blend-mode:screen}
+.chat-head{display:flex;align-items:center;gap:12px;padding:12px 14px;background:#1c1713;border-bottom:1px solid #2d241d;color:#eadfc9}
+.chat-head img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid #c9a97a}
+.chat-head b{display:block;font-size:.95rem}.chat-head span{font-size:.75rem;color:#a99377}
+.meter{margin-left:auto;text-align:right;font:500 .68rem var(--mono);color:#a99377;letter-spacing:.06em}
+.meter .bar{width:110px;height:7px;background:#2d241d;border-radius:7px;margin-top:4px;overflow:hidden}
+.meter .bar i{display:block;height:100%;width:8%;background:linear-gradient(90deg,#c9a97a,#e05d3a);transition:width .6s ease}
+.log{height:380px;overflow-y:auto;padding:16px 14px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}
+.msg{max-width:86%;padding:10px 13px;border-radius:14px;font-size:.93rem;line-height:1.45}
+.msg.you{align-self:flex-end;background:#e9d9b5;color:#24160f;border-bottom-right-radius:4px}
+.msg.ashok{align-self:flex-start;background:#251e18;color:#f2e8d6;border:1px solid #3a2f25;border-bottom-left-radius:4px;display:grid;grid-template-columns:72px 1fr;gap:11px}
+.msg.ashok img{width:72px;height:72px;object-fit:cover;border-radius:10px}
+.msg.ashok .ta{font-size:1rem;color:#fff}
+.msg.ashok .en{font-style:italic;color:#c8b79c;margin-top:4px;font-size:.88rem}
+.msg.ashok .tag{font:500 .62rem var(--mono);color:#9c8669;letter-spacing:.08em;margin-top:6px;text-transform:uppercase}
+.typing{align-self:flex-start;color:#a99377;font:500 .75rem var(--mono)}
+.typing i{display:inline-block;width:5px;height:5px;border-radius:50%;background:#a99377;margin-left:3px;animation:b 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,100%{opacity:.2}50%{opacity:1}}
+.chips{display:flex;gap:7px;padding:0 14px 10px;flex-wrap:wrap}
+.chips button{font:500 .78rem var(--sans);background:#251e18;color:#e7d6b6;border:1px solid #3a2f25;border-radius:999px;padding:.38em .85em;cursor:pointer}
+.chips button:hover{border-color:#c9a97a}
+form.ask{display:flex;gap:8px;padding:10px 14px 14px;border-top:1px solid #2d241d;background:#1c1713}
+form.ask input{flex:1;background:#0f0d0b;border:1px solid #3a2f25;color:#f2e8d6;border-radius:999px;padding:.7em 1em;font:400 .95rem var(--sans)}
+form.ask input:focus{outline:2px solid #c9a97a;outline-offset:1px}
+form.ask button{background:#c9a97a;border:0;border-radius:999px;padding:0 1.1em;font:600 .9rem var(--sans);color:#24160f;cursor:pointer}
+.stamp{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%) rotate(-12deg) scale(.6);opacity:0;pointer-events:none;
+  font:700 1.6rem var(--ta);color:#e05d3a;border:4px solid #e05d3a;border-radius:10px;padding:.2em .6em;background:rgba(15,13,11,.82);transition:all .35s cubic-bezier(.2,1.6,.4,1);white-space:nowrap;z-index:3}
+.stamp.show{opacity:1;transform:translate(-50%,-50%) rotate(-12deg) scale(1)}
+.demo-note{font-size:.8rem;color:var(--muted);margin-top:12px;text-align:center}
+
+/* STORY */
+.story{background:var(--ash)}
+.story .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.story .frame{position:relative}
+.story .frame img{border-radius:22px;box-shadow:0 24px 50px -24px rgba(60,20,10,.5)}
+.story .frame .yr{position:absolute;top:-18px;left:-18px;background:var(--maroon);color:var(--ash);font:700 1.1rem var(--serif);padding:.5em .9em;border-radius:14px;transform:rotate(-4deg)}
+.story .frame .yr2{position:absolute;bottom:-18px;right:-14px;background:var(--leaf);color:var(--ash);font:700 1.1rem var(--serif);padding:.5em .9em;border-radius:14px;transform:rotate(3deg)}
+.timeline{list-style:none;padding:0;margin:26px 0;border-left:3px solid var(--maroon);}
+.timeline li{padding:0 0 18px 22px;position:relative}
+.timeline li::before{content:"";position:absolute;left:-9px;top:7px;width:15px;height:15px;border-radius:50%;background:var(--ash);border:3px solid var(--maroon)}
+.timeline b{font-family:var(--serif);font-size:1.05rem}
+.pull{margin:28px 0 0;padding:22px 26px;background:var(--maroon);color:var(--ash);border-radius:18px}
+.pull .ta{font-size:1.4rem;font-weight:600}.pull p{margin:0}.pull .en{opacity:.8;font-style:italic}
+
+/* CARDS */
+.cards-sec{background:linear-gradient(180deg,#efe3cb,var(--ash))}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:#fff;border-radius:20px;padding:18px;border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;transition:transform .2s ease, box-shadow .2s ease}
+.card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 18px 40px -22px rgba(60,20,10,.45)}
+.card .q{align-self:flex-end;background:var(--wall);padding:.5em .9em;border-radius:14px 14px 4px 14px;font-size:.92rem;font-weight:500}
+.card .a{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start}
+.card .a img{width:64px;height:64px;border-radius:12px;object-fit:cover}
+.card .a .ta{font-weight:600;font-size:.98rem;line-height:1.45}
+.card .a .en{font-style:italic;color:var(--muted);font-size:.88rem;margin-top:4px}
+
+/* FEATURES */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.feat .ico{width:44px;height:44px;border-radius:12px;background:var(--maroon);color:var(--ash);display:grid;place-items:center;font:700 1.2rem var(--serif);margin-bottom:14px}
+.feat h3{font-size:1.2rem;margin-bottom:6px}
+.feat p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* GALLERY */
+.gallery-sec{background:var(--maroon);color:var(--ash)}
+.gallery-sec .eyebrow{color:#e7c56a}.gallery-sec .lede{color:#e6d3c4}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:40px}
+.face{position:relative;border-radius:14px;overflow:hidden;cursor:pointer;aspect-ratio:1;background:#3d0e0e;border:0;padding:0;color:inherit}
+.face img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease, filter .35s ease;filter:saturate(.9)}
+.face span{position:absolute;inset:auto 0 0 0;padding:28px 10px 9px;font-size:.8rem;font-weight:600;background:linear-gradient(0deg,rgba(30,8,8,.92),transparent);text-align:left}
+.face:hover img,.face:focus-visible img{transform:scale(1.07);filter:saturate(1.1)}
+.gallery-note{margin-top:18px;font-size:.85rem;color:#e6d3c4}
+
+/* INSTALL */
+.install{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.install>div,.hero .wrap>div,.story .wrap>div,.duo>div{min-width:0}
+.tabs{display:flex;gap:6px;margin:28px 0 0;flex-wrap:wrap}
+.tabs button{font:600 .88rem var(--sans);padding:.6em 1.1em;border-radius:999px;border:2px solid var(--maroon);background:transparent;color:var(--maroon);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--maroon);color:var(--ash)}
+.panel{margin-top:16px;background:#1b1512;color:#f0e4cf;border-radius:18px;padding:20px}
+.panel[hidden]{display:none}
+.panel p{margin:0 0 10px;color:#cbb898;font-size:.92rem}
+.code{display:flex;align-items:center;gap:10px;background:#0f0d0b;border:1px solid #3a2f25;border-radius:12px;padding:10px 12px;margin-bottom:10px}
+.code code{font:500 .85rem var(--mono);flex:1;overflow-x:auto;white-space:nowrap}
+.code button{font:600 .75rem var(--sans);background:#c9a97a;color:#24160f;border:0;border-radius:8px;padding:.45em .8em;cursor:pointer;flex-shrink:0}
+.panel ol{margin:0;padding-left:20px;font-size:.93rem}
+table.use{width:100%;border-collapse:collapse;margin-top:28px;font-size:.93rem;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+table.use td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+table.use tr:last-child td{border-bottom:0}
+table.use td:first-child{font:500 .84rem var(--mono);color:var(--maroon);width:44%}
+.tip{margin-top:16px;padding:14px 18px;border-radius:14px;background:var(--wall);font-size:.93rem}
+
+/* FAQ */
+.faq{max-width:820px;margin:36px auto 0}
+.faq details{border-bottom:1px solid var(--line);padding:18px 4px}
+.faq summary{cursor:pointer;font:600 1.12rem var(--serif);list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";font-family:var(--sans);color:var(--maroon);font-size:1.4rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--muted)}
+
+/* SHARE + CREATOR */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel-l{border-radius:24px;padding:36px}
+.share{background:var(--wall)}
+.creator{background:#fff;border:1px solid var(--line)}
+.panel-l h3{font-size:1.8rem;margin-bottom:10px}
+.links{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:8px}
+.links a{text-decoration:none;border-bottom:1px solid var(--line)}
+.links a:hover{color:var(--maroon)}
+.links b{display:inline-block;width:92px;font-size:.8rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+
+/* FINAL */
+.final{background:linear-gradient(180deg,var(--maroon),#3a0d0d);color:var(--ash);text-align:center}
+.final .stripes{margin:0 auto 26px}
+.final h2 .ta{display:block;font-family:var(--ta);font-size:.62em;font-weight:600;color:#e7c56a;margin-bottom:10px}
+.final p{color:#e6d3c4;margin:14px 0 30px}
+.final .btn-solid{background:var(--ash);color:var(--maroon);border-color:var(--ash);box-shadow:0 6px 0 #1f0606}
+footer{background:#1f0909;color:#bfa592;font-size:.82rem;padding:32px 0}
+footer p{margin:0 0 6px;max-width:860px}
+
+@media (max-width:960px){
+  .hero .wrap,.story .wrap,.install,.duo{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr 1fr}.features{grid-template-columns:1fr 1fr}
+  section{padding:72px 0}
+}
+@media (max-width:620px){
+  .cards,.features{grid-template-columns:1fr}
+  .log{height:340px}
+  .hero{padding-top:56px}
+  .panel-l{padding:26px}
+  .meter .bar{width:70px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><img class="mark-img" src="img/ashok-content.jpg" alt="" width="32" height="32">Ashok Mode</a>
+    <ul>
+      <li><a href="#who">Who is Ashok</a></li>
+      <li><a href="#replies">Replies</a></li>
+      <li><a href="#faces">26 faces</a></li>
+      <li><a href="#install">Install</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="nav-cta" href="https://github.com/rockingmanoj/ashok-skill">GitHub ★</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Jaya TV's Ashok · Enge Brahmanan · Now in Claude</div>
+      <h1>Ask Ashok <em>anything.</em></h1>
+      <p class="h1b">He won't answer. He'll ask you something deeper.</p>
+      <p class="quote-ta ta">இதுல சந்தோஷப்படுறதுக்கு என்ன இருக்கு?</p>
+      <p class="quote-en">What is there to be happy about?</p>
+      <p class="sub">Ashok Mode is a free Claude skill that replies to any question the way Ashok from Jaya TV's <i>Enge Brahmanan</i> would. Calm, deadpan, and so philosophical that your birthday wish becomes a talk on the final journey of man. In Tamil and English, with a reaction face for every reply.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="#install">Install free →</a>
+        <a class="btn btn-ghost" href="#replies">See Ashok in action ↓</a>
+      </div>
+      <small>Works with Claude Code, Claude.ai and the Claude desktop app · Open source · Not affiliated with Jaya TV</small>
+    </div>
+
+    <div>
+      <div class="tv" role="region" aria-label="Try Ashok: a demo chat">
+        <div class="screen">
+          <div class="chat-head">
+            <img src="img/ashok-aura.jpg" alt="Ashok">
+            <div><b>Ashok</b><span>searching for something · since 2009</span></div>
+            <div class="meter" aria-live="polite"><span id="meterLabel">YOUR CONFUSION</span><div class="bar"><i id="meterBar"></i></div></div>
+          </div>
+          <div class="log" id="log" aria-live="polite"></div>
+          <div class="chips" id="chips"></div>
+          <form class="ask" id="ask">
+            <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">Ask Ashok a question</label>
+            <input id="q" autocomplete="off" placeholder="Ask Ashok anything… (English, Tamil or Tanglish)" maxlength="140">
+            <button type="submit">Ask</button>
+          </form>
+          <div class="stamp ta" id="stamp">ஒண்ணுமே புரியல</div>
+        </div>
+        <span class="label">ASHOK MODE · DEMO</span>
+      </div>
+      <p class="demo-note">This little demo uses pre-written replies. The real skill inside Claude answers anything you ask.</p>
+    </div>
+  </div>
+</header>
+
+<section class="story" id="who">
+  <div class="wrap">
+    <div class="frame">
+      <span class="yr">2009 · Jaya TV</span>
+      <img src="img/ashok-birthday-speech.jpg" alt="Ashok during the birthday scene in Enge Brahmanan" loading="lazy">
+      <span class="yr2">2026 · Instagram</span>
+    </div>
+    <div>
+      <div class="eyebrow">The story</div>
+      <h2>Who is this Ashok, and why is he everywhere?</h2>
+      <p class="lede" style="margin-top:16px">In 2009, Jaya TV aired <i>Enge Brahmanan</i>, a serial based on Cho Ramaswamy's novel. Its hero, Ashok, was a quiet young man in a half-sleeve shirt and veshti, vibhuti on his forehead, searching for something he could never name.</p>
+      <ul class="timeline">
+        <li><b>His parents wished him a happy birthday.</b><br>He told them every minute is a journey towards death.</li>
+        <li><b>His mother bought him a new shirt.</b><br>He said he already had the one she gave him: his body.</li>
+        <li><b>His principal asked about his future.</b><br>He said a man needs neither the past nor the future.</li>
+        <li><b>Seventeen years later, Instagram found him.</b><br>Today he's "Depression Ashok", the king of Tamil reels, and the calmest man on the internet.</li>
+      </ul>
+      <blockquote class="pull">
+        <p class="ta">"நாளைக்கு அது உன் கையில இல்லப்பா."</p>
+        <p class="en">Tomorrow is not in your hands, my friend.</p>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="cards-sec" id="replies">
+  <div class="wrap">
+    <div class="eyebrow">See Ashok in action</div>
+    <h2>Real questions. Ashok answers.</h2>
+    <p class="lede" style="margin-top:12px">Every reply comes in Tamil and English, with the face to match.</p>
+    <div class="cards" id="cards"></div>
+    <div style="text-align:center;margin-top:40px"><a class="btn btn-solid" href="#install">Try it yourself →</a></div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="eyebrow">What you get</div>
+    <h2>Everything Ashok, in one skill</h2>
+    <div class="features">
+      <div class="feat"><div class="ico">26</div><h3>Reaction faces</h3><p>Ashok picks the face that fits his reply: detached, unimpressed, pondering, the green aura, and the rare cheeky grin.</p></div>
+      <div class="feat"><div class="ico ta">அ</div><h3>Tamil and English</h3><p>Iyer-dialect Tamil (நேக்கு, மத்தவா, நன்னா) the way Ashok speaks, then English. Write in Tanglish and he replies in Tanglish.</p></div>
+      <div class="feat"><div class="ico">▶</div><h3>Learned from the show</h3><p>Built from the actual Jaya TV scenes: the birthday speech, the auto stand, the principal, Appa's lecture.</p></div>
+      <div class="feat"><div class="ico">?</div><h3>Real answers, if you insist</h3><p>Say "just tell me" and he'll give the correct answer, reluctantly, with one line of philosophy on top.</p></div>
+    </div>
+    <p style="color:var(--muted);margin-top:18px">Plus cameos from the Bhagavathar and a very confused listener.</p>
+  </div>
+</section>
+
+<section class="gallery-sec" id="faces">
+  <div class="wrap">
+    <div class="eyebrow">Meet the faces</div>
+    <h2>26 moods of Ashok</h2>
+    <p class="lede" style="margin-top:12px">One for every situation life throws at you. Ashok is unbothered by all of them.</p>
+    <div class="gallery" id="gallery"></div>
+    <p class="gallery-note">Tap a face to ask Ashok something in that mood.</p>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap install">
+    <div>
+      <div class="eyebrow">Install</div>
+      <h2>Install in under a minute</h2>
+      <p class="lede" style="margin-top:12px">Free. No sign-up. Pick where you use Claude.</p>
+      <div class="tabs" role="tablist" aria-label="Install options">
+        <button role="tab" aria-selected="true" aria-controls="p1" id="t1">Claude Code</button>
+        <button role="tab" aria-selected="false" aria-controls="p2" id="t2">Manual</button>
+        <button role="tab" aria-selected="false" aria-controls="p3" id="t3">Claude.ai / desktop</button>
+      </div>
+      <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+        <p>Run these in Claude Code, then restart:</p>
+        <div class="code"><code>/plugin marketplace add rockingmanoj/ashok-skill</code><button type="button" data-copy>Copy</button></div>
+        <div class="code"><code>/plugin install ashok@ashok-skill</code><button type="button" data-copy>Copy</button></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <p>In your terminal, then restart Claude Code:</p>
+        <div class="code"><code>git clone https://github.com/rockingmanoj/ashok-skill.git &amp;&amp; cp -R ashok-skill/skills/ashok ~/.claude/skills/</code><button type="button" data-copy>Copy</button></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+        <ol>
+          <li>Download the repo from <a href="https://github.com/rockingmanoj/ashok-skill">GitHub</a> (Code → Download ZIP) and unzip it.</li>
+          <li>Zip the <code>skills/ashok</code> folder.</li>
+          <li>In Claude, open Settings → Capabilities → Skills and upload the zip.</li>
+        </ol>
+      </div>
+      <p style="margin-top:18px">Then just say: <b>Ask Ashok: should I quit my job?</b> or <b>Ashok mode on</b></p>
+    </div>
+    <div>
+      <div class="eyebrow">How to use</div>
+      <h2>Talk to Ashok</h2>
+      <table class="use">
+        <tr><td>Ask Ashok: …</td><td>Replies once, in character</td></tr>
+        <tr><td>Ashok mode on</td><td>Every reply is Ashok until you say "Ashok mode off"</td></tr>
+        <tr><td class="ta">அசோக், …</td><td>Tamil first, then English</td></tr>
+        <tr><td>Ashok, enna …</td><td>Tanglish, then English</td></tr>
+        <tr><td>Just tell me</td><td>The real answer, given reluctantly</td></tr>
+        <tr><td>Tamil only / English only</td><td>One language instead of both</td></tr>
+      </table>
+      <div class="tip"><b>Tip:</b> the smaller your question, the bigger his answer. Wish him something happy and see what happens.</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:#efe3cb">
+  <div class="wrap">
+    <div style="text-align:center"><div class="eyebrow">FAQ</div><h2>Questions Ashok won't answer</h2><p class="lede" style="margin:12px auto 0">So we will.</p></div>
+    <div class="faq">
+      <details><summary>Is this official? Is it from Jaya TV?</summary><p>No. It's an unofficial, fan-made parody made for fun. It isn't affiliated with Jaya TV, the makers of <i>Enge Brahmanan</i>, the estate of Cho Ramaswamy, or the actor who played Ashok.</p></details>
+      <details><summary>Is it free?</summary><p>Yes, completely. The skill is open source on GitHub. You just need access to Claude.</p></details>
+      <details><summary>Does it work in Tamil?</summary><p>Yes. Every reply comes in Tamil and English. Ask in Tamil script, Tanglish or English.</p></details>
+      <details><summary>Will Ashok actually answer my question?</summary><p>Usually not. That's the point. If you really need the answer, say "just tell me" and he'll give it, reluctantly.</p></details>
+      <details><summary>Is it safe? All that talk about death…</summary><p>The death-and-detachment humour is only for light, playful questions. If someone seems genuinely low or mentions self-harm, Ashok mode switches off and Claude responds seriously, with helpline numbers. Ashok also never insults any caste, religion or community.</p></details>
+      <details><summary>Can I suggest a dialogue or report a bad reply?</summary><p>Please do. Email <a href="mailto:growwithmanoj@gmail.com">growwithmanoj@gmail.com</a> or open an <a href="https://github.com/rockingmanoj/ashok-skill/issues">issue on GitHub</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="share">
+  <div class="wrap duo">
+    <div class="panel-l share">
+      <div class="eyebrow">Share</div>
+      <h3>Got a reply that broke your brain?</h3>
+      <p>Screenshot it with the Ashok face and post it. Tag <b>@learnwithman</b> on Instagram. The best ones get featured here.</p>
+      <a class="btn btn-solid" href="https://www.instagram.com/learnwithman/">Follow @learnwithman →</a>
+    </div>
+    <div class="panel-l creator">
+      <div class="eyebrow">Creator</div>
+      <h3>Made by Manoj R</h3>
+      <p style="color:var(--muted)">Built for fun after Ashok took over every Instagram feed. If Ashok confused you properly, star the repo. It helps other Jaya TV Ashok fans find it.</p>
+      <ul class="links">
+        <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/r-manoj/">linkedin.com/in/r-manoj</a></li>
+        <li><b>Instagram</b><a href="https://www.instagram.com/learnwithman/">@learnwithman</a></li>
+        <li><b>GitHub</b><a href="https://github.com/rockingmanoj">github.com/rockingmanoj</a></li>
+        <li><b>Feedback</b><a href="mailto:growwithmanoj@gmail.com">growwithmanoj@gmail.com</a></li>
+      </ul>
+      <a class="btn btn-ghost" href="https://github.com/rockingmanoj/ashok-skill">⭐ Star on GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="stripes" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div style="width:14px;height:14px;border-radius:50%;background:#c8202a;margin:-14px auto 26px" aria-hidden="true"></div>
+    <h2><span class="ta">நாளைக்கு அது உன் கையில இல்ல.</span>Install it today.</h2>
+    <p>Tomorrow is not in your hands. Ashok is one command away.</p>
+    <a class="btn btn-solid" href="#install">Install Ashok Mode free →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Ashok Mode is an unofficial fan-made parody for non-commercial fun. Ashok and <i>Enge Brahmanan</i> were created by Cho Ramaswamy and aired on Jaya TV; the character, dialogues and images belong to their respective owners. Rights holders can request removal at <a href="mailto:growwithmanoj@gmail.com">growwithmanoj@gmail.com</a>.</p>
+    <p>Skill text MIT licensed · Made by Manoj R · © 2026</p>
+  </div>
+</footer>
+
+<script>
+const R = [
+  {k:["birthday","bday","பிறந்த","pirantha","born"],img:"ashok-detached",ta:"ஓஹோ. இதுல சந்தோஷப்படுறதுக்கு என்ன இருக்கு? பிறந்த நாள்ங்கறது மரண நாளுக்கு ஒரு மைல்கல் தானே?",en:"Oh. What is there to be happy about? Isn't a birthday just a milestone to the death day?"},
+  {k:["salary","hike","raise","increment","bonus","சம்பளம்"],img:"ashok-unimpressed",ta:"சம்பளம் 30% ஏறிடுத்து. ஆசை எத்தனை சதவீதம் ஏறித்து? அதை யாராவது கணக்கு பண்றாளா?",en:"The salary went up. By what percent did the desire go up? Does anyone calculate that?"},
+  {k:["iphone","android","phone","mobile","போன்"],img:"ashok-doubtful",ta:"போனை நீங்க use பண்றேளா, இல்ல போன் உங்களை use பண்றதா?",en:"Do you use the phone, or does the phone use you?"},
+  {k:["battery","charge","charging"],img:"ashok-detached",ta:"எல்லாத்துக்கும் ஒரு percentage இருக்கு. உங்களுக்கு எவ்வளவு இருக்குன்னு யாருக்கும் தெரியாது. charger-ம் கிடையாது.",en:"Everything has a percentage left. Nobody knows how much you have left. And there is no charger."},
+  {k:["gym","workout","fit","muscle","exercise"],img:"ashok-smirk",ta:"உடம்பை வளக்கறேள். இது வாடகை வீடு. ஒருநாள் காலி பண்ணணும். அதுக்கு எதுக்கு marble போடறேள்?",en:"You are building the body. It is a rented house. One day you must vacate it. Why lay marble in it?"},
+  {k:["crush","reply","text","ghost","seen"],img:"ashok-ponder",ta:"பதில் வரல. மௌனமும் ஒரு பதில் தான். உங்க மனசு அந்த மௌனத்தை கேக்க தயாரா?",en:"No reply. Silence is also a reply. Is your mind ready to listen to it?"},
+  {k:["love","girlfriend","boyfriend","காதல்","kadhal"],img:"ashok-ponder",ta:"நல்லது. யாரை? அவாளையா, இல்ல அவாளைப் பத்தி நீங்க கட்டிண்டு இருக்கற கற்பனையையா?",en:"Good. Whom? The person, or the picture of the person you have built in your head?"},
+  {k:["marry","marriage","wedding","கல்யாணம்","kalyanam"],img:"ashok-eyes-down",ta:"கல்யாணம் ஆனவா எல்லாரும் சந்தோஷமா இருக்காளா மாமி?",en:"Is everyone who got married happy, Mami?"},
+  {k:["job","quit","resign","career"],img:"ashok-asks-back",ta:"வேலையை விடறதா, இல்ல வேலை மேல இருக்கற பற்றை விடறதா? ரெண்டும் வேற வேற.",en:"Quit the job, or quit your attachment to the job? Those are two different things."},
+  {k:["2am","2 am","midnight","status update","late night call"],img:"ashok-sweating",ta:"ராத்திரி ரெண்டு மணிக்கு status-ஆ? அந்த நேரத்துல ரிஷிகள் தியானம் பண்ணுவா. நாம Excel பண்றோம்.",en:"A status update at 2 a.m.? At that hour the rishis meditated. We do Excel."},
+  {k:["manager","boss","toxic","office","work"],img:"ashok-smirk",ta:"மேனேஜர் மாறிண்டே இருப்பா. மனசு மட்டும் உங்களோட கடைசி வரைக்கும் வரும். அதை யார் மேனேஜ் பண்றா?",en:"Managers keep changing. Only your mind stays with you till the end. Who is managing that?"},
+  {k:["interview"],img:"ashok-blank",ta:"அவா உங்களை interview பண்ணுவா. நீங்க உங்களை எப்போ interview பண்ணப்போறேள்?",en:"They will interview you. When will you interview yourself?"},
+  {k:["future","five years","plan","plans"],img:"ashok-eyes-down",ta:"பாஸ்ட், ஃபியூச்சர் ரெண்டுமே மனுஷனுக்கு தேவையில்லைன்னு நினைக்கிறேன். ஹியர். நவ்.",en:"I think a man needs neither the past nor the future. Here. Now."},
+  {k:["rich","money","crypto","stock","invest","பணம்"],img:"ashok-unimpressed",ta:"பணக்காரன் ஆகறது சுலபம். போதும்னு சொல்றது தான் கஷ்டம். உங்களுக்கு எவ்வளவு போதும்?",en:"Becoming rich is easy. Saying \"enough\" is the hard part. How much is enough for you?"},
+  {k:["exam","marks","result","pass","fail","study"],img:"ashok-polite-smile",ta:"ஒரே ஒரு கிளாஸ் தான் போனேன், 95% வந்தது. அதையும் விட்டிருந்தா 100% வந்திருக்கும் சார்.",en:"I attended one class and got 95%. If I had missed that one too, I would have got 100%, sir."},
+  {k:["food","dinner","lunch","eat","hungry","சாப்பாடு","biryani"],img:"ashok-preaching",ta:"நாம உணவை சாப்பிடறோம்னு நினைக்கிறோம். உண்மையில உணவு தான் நம்மள கொஞ்சம் கொஞ்சமா சாப்பிட்டுண்டு இருக்கு.",en:"We think we eat food. In truth, the food is eating us, little by little."},
+  {k:["tomorrow","naalaiku","நாளைக்கு","later"],img:"ashok-asks-back",ta:"நாளைக்கா? நாளைக்கு அது உன் கையில இல்லப்பா.",en:"Tomorrow? Tomorrow is not in your hands, my friend."},
+  {k:["shirt","dress","clothes","outfit","shopping","sale"],img:"ashok-content",ta:"புது சட்டை எதுக்கு? நீங்க கொடுத்த சட்டை ஏற்கனவே என்னாண்ட இருக்கே. இந்த உடம்பு தான் அது.",en:"Why a new shirt? I already have the shirt you gave me. This body."},
+  {k:["why are you","like this","weird","normal","strange"],img:"ashok-what-is-normal",ta:"எது நார்மல்ங்கறது? எதை நாம நினைக்கிறோமோ அதை பொறுத்து தானேப்பா இருக்கு?",en:"What is \"normal\"? Doesn't it depend on what we think, Appa?"},
+  {k:["searching","looking for","what do you want","happy","happiness","சந்தோஷ"],img:"ashok-ponder",ta:"எதையோ பறி கொடுத்த மாதிரி இருக்கு. அதான் தேடிண்டு இருக்கேன். அது என்ன வஸ்துங்கறது கிடைச்சதுக்கு அப்புறம் தானே தெரியும்?",en:"It feels like I've lost something, so I'm searching. You only know what it is after you find it, no?"},
+  {k:["party","goa","trip","weekend","movie","outing","film"],img:"ashok-garden-reading",ta:"நீங்க போயிட்டு வாங்கோ. நான் கார்டன்ல உட்கார்ந்து படிச்சிண்டு இருக்கேன்.",en:"You go. I'll sit in the garden and read."},
+  {k:["bored","boring","போர்"],img:"ashok-aura",ta:"போரடிக்கறது யாருக்கு? மனசுக்கா, ஆத்மாவுக்கா? ஆத்மாவுக்கு போரடிக்காது.",en:"Who is bored? The mind, or the soul? The soul does not get bored."},
+  {k:["coffee","tea","காபி","டீ","chai"],img:"ashok-asks-back",ta:"ரெண்டும் சூடா தான் வரும். கொஞ்ச நேரத்துல ரெண்டும் ஆறிடும். முடிவு ஒண்ணு தானே?",en:"Both come hot. In a little while, both go cold. The end is the same, no?"},
+  {k:["sleep","night","insomnia","தூக்கம்"],img:"ashok-poetic",ta:"தூக்கம் வராதவனுக்கு ராத்திரி நீளம். விழிப்பு வந்தவனுக்கு வாழ்க்கையே ஒரு கனவு.",en:"To the sleepless, the night is long. To the awakened, life itself is a dream."},
+  {k:["ai","chatgpt","claude","robot","machine","tech"],img:"ashok-doubtful",ta:"மெஷினுக்கு அறிவு வந்துடுத்துன்னு சொல்றா. மனுஷனுக்கு எப்போ வரும்?",en:"They say the machine has become intelligent. When will man?"},
+  {k:["instagram","insta","reel","followers","views","viral","famous"],img:"ashok-weary",ta:"ஆயிரம் பேர் உங்களை follow பண்றா. நீங்க உங்களை எப்போவாவது follow பண்ணிருக்கேளா?",en:"A thousand people follow you. Have you ever followed yourself?"},
+  {k:["traffic","rain","rained","raining","late","stuck"],img:"ashok-weary",ta:"மழை நிக்கும். டிராஃபிக் நகரும். நீங்க மட்டும் தான் stuck-னு நினைக்கிறேள்.",en:"The rain will stop. The traffic will move. Only you think you are stuck."},
+  {k:["diwali","pongal","new year","festival","christmas","eid"],img:"ashok-content",ta:"வெளியில விளக்கு ஏத்தறோம். உள்ள இருட்டா தான் இருக்கு. அங்க ஒரு விளக்கு ஏத்தலாமா?",en:"We light lamps outside. Inside it is still dark. Shall we light one there?"},
+  {k:["bharathi","bharathiyar","பாரதி","hero","respect"],img:"ashok-bharathiyar",ta:"ரெஸ்பெக்ட் இல்ல. வர்ஷிப் பண்றேன்.",en:"Not respect. I worship him."},
+  {k:["friends","friend","lonely","alone"],img:"ashok-cheeky",ta:"நேக்கு ஒரு friend இருக்கான். அவன் எப்பவும் என்னோடயே இருக்கான். நானே தான்.",en:"I have one friend. He is always with me. Me."},
+  {k:["sit","sit down","talk to you"],img:"ashok-listening",ta:"இல்ல பரவாயில்லப்பா. நான் நிக்கிறேன். சொல்லுங்கோ.",en:"No, it's fine. I'll stand. Tell me."},
+  {k:["bye","goodbye","see you","tata","போயிட்டு"],img:"ashok-walks-away",ta:"போயிட்டு வரேன்னு சொல்லுங்கோ. போறதுன்னு ஒண்ணு இல்ல. வர்றதுன்னும் ஒண்ணு இல்ல.",en:"Say \"I'll go and come back\". There is no real going. And no real coming."},
+  {k:["understand","confused","puriyala","புரியல"],img:"ashok-eyes-down",ta:"புரியலன்னா நல்லது. புரிஞ்சுட்டதா நினைக்கறவா தான் ஆபத்து.",en:"Not understanding is good. It's those who think they understood who are in danger."},
+  {k:["hi","hello","hey","vanakkam","வணக்கம்","how are you","sowkiyama"],img:"ashok-content",ta:"சௌக்கியம். ஆனா \"நான்\"ங்கறது யாருன்னு தெரிஞ்சா தான் சௌக்கியமா இல்லையான்னு சொல்ல முடியும்.",en:"I am well. But only once I know who this \"I\" is can I truly say whether I am well."},
+  {k:["just tell me","seriously","answer me","please answer"],img:"ashok-explains",ta:"சரி. இங்க demo-ல நேக்கு எல்லாம் தெரியாது. Claude-ல install பண்ணுங்கோ, அங்க நிஜமா பதில் சொல்றேன்.",en:"Fine. In this demo I don't know everything. Install me in Claude, and there I'll really answer."}
+];
+const FALLBACK = [
+  {img:"ashok-asks-back",ta:"கேள்வி நல்லா இருக்கு. ஆனா கேக்கறது யாரு? அது தெரிஞ்சா பதிலே வேண்டாம்.",en:"Good question. But who is asking? Know that, and you won't need the answer."},
+  {img:"ashok-doubtful",ta:"இந்த கேள்வி இல்லாம இருந்திருந்தா நீங்க இன்னும் சந்தோஷமா இருந்திருப்பேளோ?",en:"If this question didn't exist, would you have been happier?"},
+  {img:"ashok-aura",ta:"எல்லாம் மாயை. இந்த கேள்வியும் தான்.",en:"Everything is maya. This question too."},
+  {img:"ashok-insists",ta:"தண்ணி பள்ளத்தை நோக்கி தானே பாயும்?",en:"Water flows towards the low ground, doesn't it?"},
+  {img:"ashok-weary",ta:"நேக்கே தெரியல. நீங்க ஏன் என்னாண்ட கேக்கறேள்?",en:"I don't know myself. Why are you asking me?"},
+  {img:"ashok-poetic",ta:"பதில் வெளியில இல்ல. உள்ள இருக்கு. கொஞ்சம் கண்ணை மூடுங்கோ.",en:"The answer is not outside. It is inside. Close your eyes for a while."}
+];
+const CHIPS=["Happy birthday Ashok!","I got a salary hike","iPhone or Android?","I'm so bored","My crush didn't reply","Come to my party"];
+const $=s=>document.querySelector(s);
+const log=$("#log"), meterBar=$("#meterBar"), stamp=$("#stamp");
+let confusion=8, fb=0, last="";
+function esc(t){return t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]))}
+function pick(q){
+  const s=q.toLowerCase(); let best=null,score=0;
+  for(const r of R){let n=0;for(const k of r.k){const hit=/^[\x00-\x7f]+$/.test(k)?new RegExp("(^|[^a-z])"+k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^a-z])").test(s):s.includes(k);if(hit) n+=k.length;} if(n>score){score=n;best=r;}}
+  if(best && best.img!==last) return best;
+  if(best) return best;
+  const f=FALLBACK[fb++%FALLBACK.length]; return f;
+}
+function addYou(t){const d=document.createElement("div");d.className="msg you";d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight}
+function addAshok(r){
+  const d=document.createElement("div");d.className="msg ashok";
+  d.innerHTML=`<img src="img/${r.img}.jpg" alt="Ashok, ${r.img.replace("ashok-","").replace(/-/g," ")}"><div><div class="ta">${esc(r.ta)}</div><div class="en">${esc(r.en)}</div><div class="tag">${r.img.replace("ashok-","").replace(/-/g," ")}</div></div>`;
+  log.appendChild(d);log.scrollTop=log.scrollHeight;last=r.img;
+}
+function bump(){
+  confusion=Math.min(100,confusion+18+Math.round(Math.random()*8));meterBar.style.width=confusion+"%";
+  if(confusion>=100){stamp.classList.add("show");setTimeout(()=>{stamp.classList.remove("show");confusion=20;meterBar.style.width="20%"},2200)}
+}
+let busy=false;
+function ask(q){
+  q=q.trim(); if(!q||busy) return; busy=true; addYou(q);
+  const t=document.createElement("div");t.className="typing";t.innerHTML="Ashok is thinking<i></i><i></i><i></i>";log.appendChild(t);log.scrollTop=log.scrollHeight;
+  setTimeout(()=>{t.remove();addAshok(pick(q));bump();busy=false},900+Math.random()*700);
+}
+$("#ask").addEventListener("submit",e=>{e.preventDefault();const i=$("#q");ask(i.value);i.value=""});
+const chips=$("#chips");CHIPS.forEach(c=>{const b=document.createElement("button");b.type="button";b.textContent=c;b.onclick=()=>ask(c);chips.appendChild(b)});
+// opening line
+addAshok({img:"ashok-aura",ta:"கேளுங்கோ. ஆனா பதில் கிடைக்கும்னு நினைக்காதீங்கோ.",en:"Ask. But don't expect an answer."});
+
+// reply cards
+const CARDS=[
+ ["I got a 30% salary hike!","ashok-unimpressed","சம்பளம் 30% ஏறிடுத்து. ஆசை எத்தனை சதவீதம் ஏறித்து?","The salary went up 30%. By what percent did the desire go up?"],
+ ["iPhone or Android?","ashok-doubtful","போனை நீங்க use பண்றேளா, இல்ல போன் உங்களை use பண்றதா?","Do you use the phone, or does the phone use you?"],
+ ["I should start going to the gym.","ashok-smirk","இது வாடகை வீடு. ஒருநாள் காலி பண்ணணும். அதுக்கு எதுக்கு marble போடறேள்?","It is a rented house. One day you must vacate it. Why lay marble in it?"],
+ ["My crush didn't reply to my text.","ashok-ponder","மௌனமும் ஒரு பதில் தான்.","Silence is also a reply."],
+ ["My phone battery is at 2%.","ashok-detached","உங்களுக்கு எவ்வளவு இருக்குன்னு யாருக்கும் தெரியாது. charger-ம் கிடையாது.","Nobody knows how much you have left. And there is no charger."],
+ ["Come to my wedding reception!","ashok-walks-away","வரேன். சாப்டுட்டு, ஆசீர்வாதம் பண்ணிட்டு, அமைதியா கிளம்பறேன்.","I'll come. I'll eat, bless you, and leave quietly. Isn't that what all of us do in the end?"]
+];
+$("#cards").innerHTML=CARDS.map(([q,img,ta,en])=>`<article class="card"><div class="q">${esc(q)}</div><div class="a"><img src="img/${img}.jpg" alt="Ashok" loading="lazy"><div><div class="ta">${esc(ta)}</div><div class="en">${esc(en)}</div></div></div></article>`).join("");
+
+// gallery
+const FACES=[["detached","Birthdays, death, nothing lasts"],["aura","Peak gyaanam"],["unimpressed","Your salary hike"],["doubtful","Doubts the question itself"],["asks-back","Answers with a question"],["ponder","Searching for something"],["weary","Tired of this materialistic world"],["preaching","A lecture nobody asked for"],["explains","Finally, the real answer"],["cheeky","Gotcha"],["content","At peace"],["smirk","Amused at the world"],["eyes-down","Silence"],["poetic","Reciting a verse"],["reading","\"I read in the Upanishads…\""],["blank","Being given career advice"],["sweating","A 2 a.m. office call"],["walks-away","Last line, then he leaves"],["birthday-speech","The birthday speech"],["polite-smile","\"100%, sir\""],["what-is-normal","What is normal?"],["insists","Insisting on a deep point"],["listening","Being scolded by Appa"],["debates","Turning your argument around"],["bharathiyar","\"I worship him\""],["garden-reading","Skipping the party to read"]];
+const FACE_Q={detached:"Happy birthday!",unimpressed:"I got a salary hike",doubtful:"iPhone or Android?",ponder:"What are you searching for?",weary:"I want to be famous on Instagram",smirk:"I should go to the gym",blank:"I have an interview",sweating:"My boss called me at 2am",walks_away:"Okay bye Ashok","walks-away":"Okay bye Ashok","garden-reading":"Come to my party",bharathiyar:"Do you respect Bharathiyar?","what-is-normal":"Why are you like this?","polite-smile":"Will I pass my exam?",listening:"Sit down, I want to talk",cheeky:"You have no friends",aura:"I'm so bored",poetic:"I can't sleep at night",preaching:"What's for dinner?","eyes-down":"Where do you see yourself in 5 years?",content:"Happy Diwali!"};
+$("#gallery").innerHTML=FACES.map(([f,c])=>`<button class="face" type="button" data-f="${f}"><img src="img/ashok-${f}.jpg" alt="Ashok: ${esc(c)}" loading="lazy"><span>${esc(c)}</span></button>`).join("");
+document.querySelectorAll(".face").forEach(b=>b.addEventListener("click",()=>{
+  const q=FACE_Q[b.dataset.f]||"Tell me something, Ashok";document.getElementById("top").scrollIntoView({behavior:"smooth"});setTimeout(()=>ask(q),500);
+}));
+
+// tabs
+const tabs=[...document.querySelectorAll('[role="tab"]')];
+tabs.forEach(t=>t.addEventListener("click",()=>{tabs.forEach(x=>{x.setAttribute("aria-selected",x===t);document.getElementById(x.getAttribute("aria-controls")).hidden=x!==t})}));
+// copy
+document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",async()=>{
+  const txt=b.previousElementSibling.textContent;try{await navigator.clipboard.writeText(txt);b.textContent="Copied";}catch(e){b.textContent="Select & copy"}setTimeout(()=>b.textContent="Copy",1600);
+}));
+</script>
+</body>
+</html>
