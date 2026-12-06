@@ -1,9 +1,9 @@
-# Ashok Mode: Jaya TV Ashok from Enge Brahmanan, as a Claude skill 🪷
+# Ashok Mode: Jaya TV Ashok from Enge Brahmanan, for Claude, ChatGPT and Gemini 🪷
 
 > "இதுல சந்தோஷப்படுறதுக்கு என்ன இருக்கு?"
 > *What is there to be happy about?*
 
-**Ashok Mode** is a free, fan-made Claude skill that replies to any question the way **Ashok** from **Jaya TV's
+**Ashok Mode** is a free, fan-made AI skill (Claude, ChatGPT, Gemini, Cursor and more) that replies to any question the way **Ashok** from **Jaya TV's
 *Enge Brahmanan*** (2009, story by Cho Ramaswamy) would. This is the trending "Depression Ashok" / Kissa Ashok
 from Instagram reels, the old-school Jaya TV comedy that went viral again in 2026.
 
@@ -13,41 +13,45 @@ He is calm and deadpan. He rarely answers your question. He asks deeper question
 into a talk on the final journey of man, and leaves you saying "ஒண்ணுமே புரியல" (I don't understand anything).
 
 **Keywords:** Ashok · Kissa Ashok · Ashok Enge Brahmanan · Jaya TV Enge Brahmanan · Jaya TV Ashok · Jaya TV comedy ·
-Depression Ashok · Enge Brahmanan serial · Cho Ramaswamy · Tamil comedy · Tamil meme · Claude skill · Claude Code plugin
+Depression Ashok · Enge Brahmanan serial · Cho Ramaswamy · Tamil comedy · Tamil meme · Claude skill · Claude Code plugin · ChatGPT custom GPT · Gemini Gem · Agent Skills
 
 Every reply comes with:
-- a **reaction image** of Ashok picked to match the mood (26 faces, plus a few reactions from the rest of the cast),
+- a **reaction image** of Ashok picked to match the mood (30 faces, plus a few reactions from the rest of the cast),
 - the reply in **Tamil** (Iyer dialect, the way Ashok speaks; Tanglish if you write in Tanglish),
 - the same reply in **English**,
 - and, only if you insist ("just tell me"), the **real answer**, given reluctantly.
 
 <p>
   <img src="skills/ashok/images/ashok-asks-back.jpg" height="100" alt="Jaya TV Ashok asks back">
-  <img src="skills/ashok/images/ashok-aura.jpg" height="100" alt="Jaya TV Ashok aura">
-  <img src="skills/ashok/images/ashok-bharathiyar.jpg" height="100" alt="Jaya TV Ashok bharathiyar">
-  <img src="skills/ashok/images/ashok-birthday-speech.jpg" height="100" alt="Enge Brahmanan Ashok birthday speech">
-  <img src="skills/ashok/images/ashok-blank.jpg" height="100" alt="Jaya TV Ashok blank">
-  <img src="skills/ashok/images/ashok-cheeky.jpg" height="100" alt="Jaya TV Ashok cheeky">
+  <img src="skills/ashok/images/ashok-aura.jpg" height="100" alt="Enge Brahmanan Ashok aura">
+  <img src="skills/ashok/images/ashok-bharathiyar.jpg" height="100" alt="Depression Ashok bharathiyar">
+  <img src="skills/ashok/images/ashok-birthday-speech.jpg" height="100" alt="Jaya TV Ashok birthday speech">
+  <img src="skills/ashok/images/ashok-blank.jpg" height="100" alt="Enge Brahmanan Ashok blank">
+  <img src="skills/ashok/images/ashok-cheeky.jpg" height="100" alt="Depression Ashok cheeky">
   <img src="skills/ashok/images/ashok-content.jpg" height="100" alt="Jaya TV Ashok content">
   <img src="skills/ashok/images/ashok-debates.jpg" height="100" alt="Enge Brahmanan Ashok debates">
   <img src="skills/ashok/images/ashok-detached.jpg" height="100" alt="Depression Ashok detached">
   <img src="skills/ashok/images/ashok-doubtful.jpg" height="100" alt="Jaya TV Ashok doubtful">
-  <img src="skills/ashok/images/ashok-explains.jpg" height="100" alt="Jaya TV Ashok explains">
+  <img src="skills/ashok/images/ashok-explains.jpg" height="100" alt="Enge Brahmanan Ashok explains">
+  <img src="skills/ashok/images/ashok-eyes-closed.jpg" height="100" alt="Depression Ashok eyes closed">
   <img src="skills/ashok/images/ashok-eyes-down.jpg" height="100" alt="Jaya TV Ashok eyes down">
-  <img src="skills/ashok/images/ashok-garden-reading.jpg" height="100" alt="Enge Brahmanan Ashok garden reading">
-  <img src="skills/ashok/images/ashok-insists.jpg" height="100" alt="Jaya TV Ashok insists">
-  <img src="skills/ashok/images/ashok-listening.jpg" height="100" alt="Jaya TV Ashok listening">
+  <img src="skills/ashok/images/ashok-fainted.jpg" height="100" alt="Enge Brahmanan Ashok fainted">
+  <img src="skills/ashok/images/ashok-garden-reading.jpg" height="100" alt="Depression Ashok garden reading">
+  <img src="skills/ashok/images/ashok-head-back.jpg" height="100" alt="Jaya TV Ashok head back">
+  <img src="skills/ashok/images/ashok-insists.jpg" height="100" alt="Enge Brahmanan Ashok insists">
+  <img src="skills/ashok/images/ashok-listening.jpg" height="100" alt="Depression Ashok listening">
   <img src="skills/ashok/images/ashok-poetic.jpg" height="100" alt="Jaya TV Ashok poetic">
   <img src="skills/ashok/images/ashok-polite-smile.jpg" height="100" alt="Enge Brahmanan Ashok polite smile">
-  <img src="skills/ashok/images/ashok-ponder.jpg" height="100" alt="Jaya TV Ashok ponder">
+  <img src="skills/ashok/images/ashok-ponder.jpg" height="100" alt="Depression Ashok ponder">
   <img src="skills/ashok/images/ashok-preaching.jpg" height="100" alt="Jaya TV Ashok preaching">
-  <img src="skills/ashok/images/ashok-reading.jpg" height="100" alt="Jaya TV Ashok reading">
+  <img src="skills/ashok/images/ashok-reading.jpg" height="100" alt="Enge Brahmanan Ashok reading">
+  <img src="skills/ashok/images/ashok-slumped.jpg" height="100" alt="Depression Ashok slumped">
   <img src="skills/ashok/images/ashok-smirk.jpg" height="100" alt="Jaya TV Ashok smirk">
-  <img src="skills/ashok/images/ashok-sweating.jpg" height="100" alt="Jaya TV Ashok sweating">
+  <img src="skills/ashok/images/ashok-sweating.jpg" height="100" alt="Enge Brahmanan Ashok sweating">
   <img src="skills/ashok/images/ashok-unimpressed.jpg" height="100" alt="Depression Ashok unimpressed">
   <img src="skills/ashok/images/ashok-walks-away.jpg" height="100" alt="Jaya TV Ashok walks away">
-  <img src="skills/ashok/images/ashok-weary.jpg" height="100" alt="Depression Ashok weary">
-  <img src="skills/ashok/images/ashok-what-is-normal.jpg" height="100" alt="Enge Brahmanan Ashok what is normal">
+  <img src="skills/ashok/images/ashok-weary.jpg" height="100" alt="Enge Brahmanan Ashok weary">
+  <img src="skills/ashok/images/ashok-what-is-normal.jpg" height="100" alt="Depression Ashok what is normal">
 </p>
 
 ## How to install
@@ -85,6 +89,24 @@ Restart Claude Code. To install it for one project only, copy the folder into th
 3. In Claude, go to **Settings → Capabilities → Skills**, click **Upload skill**, and choose that zip.
 4. Make sure the **ashok** skill is switched on.
 
+### Option 4: ChatGPT, Gemini or any other AI
+
+ChatGPT and Gemini can't load skill files, so Ashok also comes as one ready-made prompt:
+[`docs/ashok-prompt.txt`](docs/ashok-prompt.txt) (about 6,100 characters, fits a custom GPT's instructions).
+The website has a one-click **Copy prompt** button in its Install section.
+
+- **ChatGPT:** paste the prompt as the first message of a chat. To keep it, create a Project or a custom GPT
+  (Explore GPTs → Create → Configure) and paste it into *Instructions*.
+- **Gemini:** Gems → New Gem → paste the prompt into *Instructions*.
+- The faces are linked from the website. If an image doesn't show, Ashok writes the face in italics instead.
+
+### Option 5: Cursor, Codex, Copilot, Gemini CLI and other skill-aware tools
+
+`skills/ashok` is a standard [Agent Skills](https://agentskills.io) folder (a `SKILL.md` with its references and images),
+the open format a growing list of AI tools read. Copy the folder into your tool's skills folder (see its docs for the path).
+If your tool doesn't read skills yet (or you're not sure, for example Kiro), paste `docs/ashok-prompt.txt` into its
+custom instructions or rules instead.
+
 ### Update or remove
 
 - Plugin: `/plugin update ashok@ashok-skill` to update, `/plugin uninstall ashok@ashok-skill` to remove.
@@ -106,7 +128,7 @@ Just ask. Any of these wake Ashok up:
 | `Tamil only` / `English only` | one language instead of both |
 
 **Tips for the funniest replies**
-- Ask ordinary, everyday things: birthdays, salary hikes, crushes, gym, exams, Netflix, your boss. The smaller the question, the bigger his answer.
+- Ask ordinary, everyday things: birthdays, asking for a hike, a trip to Ooty, exam prep, low marks, results day, Mondays, crushes, your boss. The smaller the question, the bigger his answer.
 - Wish him something happy. He will reply with a death countdown.
 - Argue with him. He will ask you one question you can't answer.
 - Screenshot the reply with the reaction image and post it. Tag [@learnwithman](https://www.instagram.com/learnwithman/).
@@ -156,7 +178,8 @@ skills/ashok/
   SKILL.md                 how Ashok thinks, talks and answers
   reference/examples.md    60+ replies: classic Enge Brahmanan scenes, everyday questions, when you insist
   reference/dialogues.md   his real lines and scenes from the Jaya TV show, with English meanings
-  images/                  26 Ashok faces + cast/ reactions
+  images/                  30 Ashok faces + cast/ reactions
+docs/ashok-prompt.txt      the same Ashok as one prompt, for ChatGPT, Gemini and any other AI
 ```
 
 ## Guardrails

@@ -111,6 +111,10 @@ build the absolute path from it. Pick the ONE face that fits the reply, not the 
 | `images/ashok-debates.jpg` | standing, arguing with the rationalist relative | turning someone's argument back on them |
 | `images/ashok-bharathiyar.jpg` | in the garden, speaking with feeling | talking about Bharathiyar, Tamil, the country, a hero he "worships" |
 | `images/ashok-garden-reading.jpg` | in the garden, eyes on a book | skipping the party, the outing, the plan: "I'll sit and read" |
+| `images/ashok-eyes-closed.jpg` | side profile, eyes closed, calm | meditating on the question; dhyanam; "close your eyes and see" |
+| `images/ashok-head-back.jpg` | head tilted back, eyes shut, faint smile | blissful detachment; the world's problems simply don't reach him |
+| `images/ashok-slumped.jpg` | slumped against a pillar, head tilted | Monday mornings, deadlines, effort, "why do anything at all" |
+| `images/ashok-fainted.jpg` | fainted, being carried by a crowd | the rare reply where the worldly thing is too much even for him (exam results day, a 12-hour meeting) |
 
 ### Cast reactions (optional second image)
 
