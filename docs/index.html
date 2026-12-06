@@ -75,6 +75,14 @@ nav.top ul a{text-decoration:none;opacity:.85}nav.top ul a:hover{opacity:1}
 .hero .sub{max-width:540px;font-size:1.05rem;margin:0 0 28px}
 .hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:16px}
 .hero small{display:block;color:var(--muted);font-size:.85rem}
+.byline{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:999px;padding:4px 14px 4px 4px;font:500 .86rem var(--sans);color:inherit;text-decoration:none;margin-bottom:16px}
+.byline img{width:30px;height:30px;border-radius:50%;object-fit:cover}
+.byline b{color:var(--maroon)}.byline:hover{border-color:var(--maroon)}
+.creator-head{display:flex;align-items:center;gap:18px;margin-bottom:14px}
+.creator-head img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--maroon);flex-shrink:0}
+.creator-head h3{margin:0}.creator-head p{margin:4px 0 0;color:var(--muted);font-size:.9rem}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.stats span{background:var(--wall);border-radius:10px;padding:.35em .75em;font:600 .82rem var(--sans)}
 .works{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 24px}
 .works .lbl{font:600 .72rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:4px}
 .logo-chip{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:999px;padding:.38em .85em .38em .5em;font:600 .84rem var(--sans);color:var(--ink,#24160f);text-decoration:none}
@@ -249,6 +257,7 @@ footer p{margin:0 0 6px;max-width:860px}
 <header class="hero" id="top">
   <div class="wrap">
     <div>
+      <a class="byline" href="https://www.instagram.com/learnwithman/" target="_blank" rel="noopener"><img src="img/manoj-sm.jpg" alt="Manoj R" width="30" height="30">Made by <b>Manoj R</b> · @learnwithman ↗</a>
       <div class="eyebrow">Jaya TV's Ashok · Enge Brahmanan · Now in your AI</div>
       <h1>Ask Ashok <em>anything.</em></h1>
       <p class="h1b">He won't answer. He'll ask you something deeper.</p>
@@ -467,13 +476,19 @@ footer p{margin:0 0 6px;max-width:860px}
     </div>
     <div class="panel-l creator">
       <div class="eyebrow">Creator</div>
-      <h3>Made by Manoj R</h3>
-      <p style="color:var(--muted)">Built for fun after Ashok took over every Instagram feed. If Ashok confused you properly, star the repo. It helps other Jaya TV Ashok fans find it.</p>
+      <div class="creator-head">
+        <img src="img/manoj.jpg" alt="Manoj R" width="96" height="96" loading="lazy">
+        <div><h3>Made by Manoj R</h3><p>Product manager · Content creator · AI builder</p></div>
+      </div>
+      <p>Manoj is a product manager and content creator with 5+ years of experience. He helps students and job seekers with career guidance and job awareness, and talks about product management, UI/UX and AI. These days he builds AI tools like this one, for fun and for real.</p>
+      <div class="stats"><span>5+ years in product</span><span>100K+ followers on Instagram + YouTube</span></div>
+      <p style="color:var(--muted);margin-top:12px">Built after Ashok took over every Instagram feed. If Ashok confused you properly, star the repo. It helps other Jaya TV Ashok fans find it.</p>
       <ul class="links">
-        <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/r-manoj/">linkedin.com/in/r-manoj</a></li>
-        <li><b>Instagram</b><a href="https://www.instagram.com/learnwithman/">@learnwithman</a></li>
+        <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/r-manoj/" target="_blank" rel="noopener">linkedin.com/in/r-manoj</a></li>
+        <li><b>Instagram</b><a href="https://www.instagram.com/learnwithman/" target="_blank" rel="noopener">@learnwithman</a></li>
+        <li><b>YouTube</b><a href="https://www.youtube.com/@careerwithmanoj" target="_blank" rel="noopener">@careerwithmanoj</a></li>
         <li><b>GitHub</b><a href="https://github.com/rockingmanoj">github.com/rockingmanoj</a></li>
-        <li><b>Feedback</b><a href="mailto:growwithmanoj@gmail.com">growwithmanoj@gmail.com</a></li>
+        <li><b>Email</b><a href="mailto:growwithmanoj@gmail.com">growwithmanoj@gmail.com</a></li>
       </ul>
       <a class="btn btn-ghost" href="https://github.com/rockingmanoj/ashok-skill">⭐ Star on GitHub</a>
     </div>
