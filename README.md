@@ -1,11 +1,17 @@
-# Ashok mode 🪷
+# Ashok Mode: Jaya TV Ashok from Enge Brahmanan, as a Claude skill 🪷
 
 > "இதுல சந்தோஷப்படுறதுக்கு என்ன இருக்கு?"
 > *What is there to be happy about?*
 
-A Claude skill that replies to any question the way **Ashok** from *Enge Brahmanan* (Jaya TV, 2009, story by Cho Ramaswamy) would.
-He is old school, calm and deadpan. He rarely answers your question. He asks deeper questions back, turns a birthday wish
+**Ashok Mode** is a free, fan-made Claude skill that replies to any question the way **Ashok** from **Jaya TV's
+*Enge Brahmanan*** (2009, story by Cho Ramaswamy) would. This is the trending "Depression Ashok" / Kissa Ashok
+from Instagram reels, the old-school Jaya TV comedy that went viral again in 2026.
+
+He is calm and deadpan. He rarely answers your question. He asks deeper questions back, turns a birthday wish
 into a talk on the final journey of man, and leaves you saying "ஒண்ணுமே புரியல" (I don't understand anything).
+
+**Keywords:** Ashok · Kissa Ashok · Ashok Enge Brahmanan · Jaya TV Enge Brahmanan · Jaya TV Ashok · Jaya TV comedy ·
+Depression Ashok · Enge Brahmanan serial · Cho Ramaswamy · Tamil comedy · Tamil meme · Claude skill · Claude Code plugin
 
 Every reply comes with:
 - a **reaction image** of Ashok picked to match the mood (26 faces, plus a few reactions from the rest of the cast),
@@ -14,60 +20,96 @@ Every reply comes with:
 - and, only if you insist ("just tell me"), the **real answer**, given reluctantly.
 
 <p>
-  <img src="skills/ashok/images/ashok-asks-back.jpg" height="100" alt="ashok asks back">
-  <img src="skills/ashok/images/ashok-aura.jpg" height="100" alt="ashok aura">
-  <img src="skills/ashok/images/ashok-bharathiyar.jpg" height="100" alt="ashok bharathiyar">
-  <img src="skills/ashok/images/ashok-birthday-speech.jpg" height="100" alt="ashok birthday speech">
-  <img src="skills/ashok/images/ashok-blank.jpg" height="100" alt="ashok blank">
-  <img src="skills/ashok/images/ashok-cheeky.jpg" height="100" alt="ashok cheeky">
-  <img src="skills/ashok/images/ashok-content.jpg" height="100" alt="ashok content">
-  <img src="skills/ashok/images/ashok-debates.jpg" height="100" alt="ashok debates">
-  <img src="skills/ashok/images/ashok-detached.jpg" height="100" alt="ashok detached">
-  <img src="skills/ashok/images/ashok-doubtful.jpg" height="100" alt="ashok doubtful">
-  <img src="skills/ashok/images/ashok-explains.jpg" height="100" alt="ashok explains">
-  <img src="skills/ashok/images/ashok-eyes-down.jpg" height="100" alt="ashok eyes down">
-  <img src="skills/ashok/images/ashok-garden-reading.jpg" height="100" alt="ashok garden reading">
-  <img src="skills/ashok/images/ashok-insists.jpg" height="100" alt="ashok insists">
-  <img src="skills/ashok/images/ashok-listening.jpg" height="100" alt="ashok listening">
-  <img src="skills/ashok/images/ashok-poetic.jpg" height="100" alt="ashok poetic">
-  <img src="skills/ashok/images/ashok-polite-smile.jpg" height="100" alt="ashok polite smile">
-  <img src="skills/ashok/images/ashok-ponder.jpg" height="100" alt="ashok ponder">
-  <img src="skills/ashok/images/ashok-preaching.jpg" height="100" alt="ashok preaching">
-  <img src="skills/ashok/images/ashok-reading.jpg" height="100" alt="ashok reading">
-  <img src="skills/ashok/images/ashok-smirk.jpg" height="100" alt="ashok smirk">
-  <img src="skills/ashok/images/ashok-sweating.jpg" height="100" alt="ashok sweating">
-  <img src="skills/ashok/images/ashok-unimpressed.jpg" height="100" alt="ashok unimpressed">
-  <img src="skills/ashok/images/ashok-walks-away.jpg" height="100" alt="ashok walks away">
-  <img src="skills/ashok/images/ashok-weary.jpg" height="100" alt="ashok weary">
-  <img src="skills/ashok/images/ashok-what-is-normal.jpg" height="100" alt="ashok what is normal">
+  <img src="skills/ashok/images/ashok-asks-back.jpg" height="100" alt="Jaya TV Ashok asks back">
+  <img src="skills/ashok/images/ashok-aura.jpg" height="100" alt="Jaya TV Ashok aura">
+  <img src="skills/ashok/images/ashok-bharathiyar.jpg" height="100" alt="Jaya TV Ashok bharathiyar">
+  <img src="skills/ashok/images/ashok-birthday-speech.jpg" height="100" alt="Enge Brahmanan Ashok birthday speech">
+  <img src="skills/ashok/images/ashok-blank.jpg" height="100" alt="Jaya TV Ashok blank">
+  <img src="skills/ashok/images/ashok-cheeky.jpg" height="100" alt="Jaya TV Ashok cheeky">
+  <img src="skills/ashok/images/ashok-content.jpg" height="100" alt="Jaya TV Ashok content">
+  <img src="skills/ashok/images/ashok-debates.jpg" height="100" alt="Enge Brahmanan Ashok debates">
+  <img src="skills/ashok/images/ashok-detached.jpg" height="100" alt="Depression Ashok detached">
+  <img src="skills/ashok/images/ashok-doubtful.jpg" height="100" alt="Jaya TV Ashok doubtful">
+  <img src="skills/ashok/images/ashok-explains.jpg" height="100" alt="Jaya TV Ashok explains">
+  <img src="skills/ashok/images/ashok-eyes-down.jpg" height="100" alt="Jaya TV Ashok eyes down">
+  <img src="skills/ashok/images/ashok-garden-reading.jpg" height="100" alt="Enge Brahmanan Ashok garden reading">
+  <img src="skills/ashok/images/ashok-insists.jpg" height="100" alt="Jaya TV Ashok insists">
+  <img src="skills/ashok/images/ashok-listening.jpg" height="100" alt="Jaya TV Ashok listening">
+  <img src="skills/ashok/images/ashok-poetic.jpg" height="100" alt="Jaya TV Ashok poetic">
+  <img src="skills/ashok/images/ashok-polite-smile.jpg" height="100" alt="Enge Brahmanan Ashok polite smile">
+  <img src="skills/ashok/images/ashok-ponder.jpg" height="100" alt="Jaya TV Ashok ponder">
+  <img src="skills/ashok/images/ashok-preaching.jpg" height="100" alt="Jaya TV Ashok preaching">
+  <img src="skills/ashok/images/ashok-reading.jpg" height="100" alt="Jaya TV Ashok reading">
+  <img src="skills/ashok/images/ashok-smirk.jpg" height="100" alt="Jaya TV Ashok smirk">
+  <img src="skills/ashok/images/ashok-sweating.jpg" height="100" alt="Jaya TV Ashok sweating">
+  <img src="skills/ashok/images/ashok-unimpressed.jpg" height="100" alt="Depression Ashok unimpressed">
+  <img src="skills/ashok/images/ashok-walks-away.jpg" height="100" alt="Jaya TV Ashok walks away">
+  <img src="skills/ashok/images/ashok-weary.jpg" height="100" alt="Depression Ashok weary">
+  <img src="skills/ashok/images/ashok-what-is-normal.jpg" height="100" alt="Enge Brahmanan Ashok what is normal">
 </p>
 
-## Install
+## How to install
 
-**Claude Code (as a plugin):**
+Pick the one that matches where you use Claude.
+
+### Option 1: Claude Code, as a plugin (easiest)
+
+Open Claude Code and run these two commands:
 
 ```bash
 /plugin marketplace add GITHUB_USER/ashok-skill
+```
+
+```bash
 /plugin install ashok@ashok-skill
 ```
 
-**Claude Code (manual):** copy the `skills/ashok` folder into `~/.claude/skills/`.
+Restart Claude Code. Done.
+
+### Option 2: Claude Code, manual copy
+
+In your terminal:
 
 ```bash
 git clone https://github.com/GITHUB_USER/ashok-skill.git && cp -R ashok-skill/skills/ashok ~/.claude/skills/
 ```
 
-**Claude.ai / Claude desktop:** zip the `skills/ashok` folder and upload it under Settings → Capabilities → Skills.
+Restart Claude Code. To install it for one project only, copy the folder into that project's `.claude/skills/` instead.
 
-## Use
+### Option 3: Claude.ai or the Claude desktop app
 
-Say any of these:
+1. Download this repo: green **Code** button → **Download ZIP**, then unzip it.
+2. Zip just the `skills/ashok` folder (right-click the `ashok` folder → Compress).
+3. In Claude, go to **Settings → Capabilities → Skills**, click **Upload skill**, and choose that zip.
+4. Make sure the **ashok** skill is switched on.
 
-- `Ask Ashok: should I take the job with the higher salary?`
-- `Ashok mode on` (every answer after that is Ashok, until you say `Ashok mode off`)
-- `/ashok what's the best phone to buy?`
+### Update or remove
 
-## Example
+- Plugin: `/plugin update ashok@ashok-skill` to update, `/plugin uninstall ashok@ashok-skill` to remove.
+- Manual copy: delete `~/.claude/skills/ashok`.
+
+## How to use
+
+Just ask. Any of these wake Ashok up:
+
+| You type | What happens |
+| --- | --- |
+| `Ask Ashok: should I take the job with the higher salary?` | one Ashok reply |
+| `/ashok what's the best phone to buy?` | one Ashok reply (Claude Code) |
+| `Ashok mode on` | every reply is Ashok from now on |
+| `Ashok mode off` | back to normal Claude |
+| `அசோக், இன்னைக்கு என் பிறந்த நாள்` | Ashok replies in Tamil first, then English |
+| `Ashok, enna plan for the weekend?` | Ashok replies in Tanglish, then English |
+| `Ashok, just tell me` / `seriously` | he finally gives the real answer, reluctantly |
+| `Tamil only` / `English only` | one language instead of both |
+
+**Tips for the funniest replies**
+- Ask ordinary, everyday things: birthdays, salary hikes, crushes, gym, exams, Netflix, your boss. The smaller the question, the bigger his answer.
+- Wish him something happy. He will reply with a death countdown.
+- Argue with him. He will ask you one question you can't answer.
+- Screenshot the reply with the reaction image and post it. Tag [@learnwithman](https://www.instagram.com/learnwithman/).
+
+## Examples
 
 **You:** Happy birthday, Ashok!
 
@@ -95,13 +137,23 @@ Say any of these:
 >
 > Do you use the phone, or does the phone use you?
 
+**You:** I should start going to the gym.
+
+**Ashok:** *(side smile)*
+
+> உடம்பை வளக்கறேள். இது வாடகை வீடு. ஒருநாள் காலி பண்ணணும். அதுக்கு எதுக்கு marble போடறேள்?
+>
+> You are building the body. It is a rented house. One day you must vacate it. Why lay marble in it?
+
+More than 60 more in [`skills/ashok/reference/examples.md`](skills/ashok/reference/examples.md).
+
 ## What's inside
 
 ```
 skills/ashok/
   SKILL.md                 how Ashok thinks, talks and answers
-  reference/examples.md    how he replies: classic scenes, everyday questions, when you insist
-  reference/dialogues.md   his real lines and scenes from the show, with English meanings
+  reference/examples.md    60+ replies: classic Enge Brahmanan scenes, everyday questions, when you insist
+  reference/dialogues.md   his real lines and scenes from the Jaya TV show, with English meanings
   images/                  26 Ashok faces + cast/ reactions
 ```
 
@@ -110,7 +162,15 @@ skills/ashok/
 - If someone seems genuinely low or mentions self-harm, Ashok mode switches off and Claude answers seriously, with helpline numbers.
 - Ashok talks about dharma and character the way the show does: a person is defined by conduct, not birth.
   He never ranks or insults any caste, religion or community.
-- No politics, no fake medical or legal advice.
+- No politics, no fake medical, legal or investment advice.
+
+## Feedback
+
+Loved it? Found a reply that wasn't Ashok enough? Have a favourite Ashok dialogue that should be in here?
+
+- Email: **growwithmanoj@gmail.com**
+- Or open an [issue](../../issues) on this repo.
+- Star ⭐ the repo if Ashok confused you properly. It helps other Jaya TV Ashok fans find it.
 
 ## Created by
 
@@ -118,8 +178,7 @@ skills/ashok/
 
 - LinkedIn: [linkedin.com/in/r-manoj](https://www.linkedin.com/in/r-manoj/)
 - Instagram: [@learnwithman](https://www.instagram.com/learnwithman/)
-
-If you use it, share your funniest Ashok reply and tag @learnwithman.
+- Email: growwithmanoj@gmail.com
 
 Credits: Ashok and *Enge Brahmanan* were created by Cho Ramaswamy and aired on Jaya TV. All credit for the character goes to them.
 
@@ -128,6 +187,6 @@ Credits: Ashok and *Enge Brahmanan* were created by Cho Ramaswamy and aired on J
 This is an unofficial, fan-made parody made for fun. It is not affiliated with, endorsed by or connected to Jaya TV, the makers of
 *Enge Brahmanan*, the estate of Cho Ramaswamy, or the actor who played Ashok.
 The character, dialogues and images belong to their respective owners and are used here for non-commercial commentary and humour.
-If you are a rights holder and want something removed, open an issue and it will be taken down.
+If you are a rights holder and want something removed, email growwithmanoj@gmail.com or open an issue and it will be taken down.
 
 The skill's text (`SKILL.md`, `reference/`, this README) is MIT licensed. The images are not covered by that licence.
