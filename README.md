@@ -16,9 +16,9 @@ into a talk on the final journey of man, and leaves you saying "ஒண்ணு�
 Depression Ashok · Enge Brahmanan serial · Cho Ramaswamy · Tamil comedy · Tamil meme · Claude skill · Claude Code plugin · ChatGPT custom GPT · Gemini Gem · Agent Skills
 
 Every reply comes with:
-- a **reaction image** of Ashok picked to match the mood (30 faces, plus a few reactions from the rest of the cast),
-- the reply in **Tamil** (Iyer dialect, the way Ashok speaks; Tanglish if you write in Tanglish),
-- the same reply in **English**,
+- a **reaction image** of Ashok picked to match the mood (31 faces, plus reactions from Appa, the Bhagavathar and a very lost listener),
+- the reply in **Tanglish** by default (Tamil in English letters, with Ashok's Iyer flavour: *nekku*, *sollungo*, *vaango*),
+- or in **Tamil script**, **English**, or **both**: just say "Tamil", "English" or "both",
 - and, only if you insist ("just tell me"), the **real answer**, given reluctantly.
 
 <p>
@@ -45,13 +45,21 @@ Every reply comes with:
   <img src="skills/ashok/images/ashok-ponder.jpg" height="100" alt="Depression Ashok ponder">
   <img src="skills/ashok/images/ashok-preaching.jpg" height="100" alt="Jaya TV Ashok preaching">
   <img src="skills/ashok/images/ashok-reading.jpg" height="100" alt="Enge Brahmanan Ashok reading">
-  <img src="skills/ashok/images/ashok-slumped.jpg" height="100" alt="Depression Ashok slumped">
-  <img src="skills/ashok/images/ashok-smirk.jpg" height="100" alt="Jaya TV Ashok smirk">
-  <img src="skills/ashok/images/ashok-sweating.jpg" height="100" alt="Enge Brahmanan Ashok sweating">
-  <img src="skills/ashok/images/ashok-unimpressed.jpg" height="100" alt="Depression Ashok unimpressed">
-  <img src="skills/ashok/images/ashok-walks-away.jpg" height="100" alt="Jaya TV Ashok walks away">
-  <img src="skills/ashok/images/ashok-weary.jpg" height="100" alt="Enge Brahmanan Ashok weary">
-  <img src="skills/ashok/images/ashok-what-is-normal.jpg" height="100" alt="Depression Ashok what is normal">
+  <img src="skills/ashok/images/ashok-shocked.jpg" height="100" alt="Depression Ashok shocked">
+  <img src="skills/ashok/images/ashok-slumped.jpg" height="100" alt="Jaya TV Ashok slumped">
+  <img src="skills/ashok/images/ashok-smirk.jpg" height="100" alt="Enge Brahmanan Ashok smirk">
+  <img src="skills/ashok/images/ashok-sweating.jpg" height="100" alt="Depression Ashok sweating">
+  <img src="skills/ashok/images/ashok-unimpressed.jpg" height="100" alt="Jaya TV Ashok unimpressed">
+  <img src="skills/ashok/images/ashok-walks-away.jpg" height="100" alt="Enge Brahmanan Ashok walks away">
+  <img src="skills/ashok/images/ashok-weary.jpg" height="100" alt="Depression Ashok weary">
+  <img src="skills/ashok/images/ashok-what-is-normal.jpg" height="100" alt="Jaya TV Ashok what is normal">
+  <img src="skills/ashok/images/cast/appa-lectures.jpg" height="100" alt="Enge Brahmanan appa lectures">
+  <img src="skills/ashok/images/cast/appa-scolds.jpg" height="100" alt="Enge Brahmanan appa scolds">
+  <img src="skills/ashok/images/cast/appa-stares.jpg" height="100" alt="Enge Brahmanan appa stares">
+  <img src="skills/ashok/images/cast/bhagavathar-laugh.jpg" height="100" alt="Enge Brahmanan bhagavathar laugh">
+  <img src="skills/ashok/images/cast/bhagavathar-smile.jpg" height="100" alt="Enge Brahmanan bhagavathar smile">
+  <img src="skills/ashok/images/cast/bhagavathar-talks.jpg" height="100" alt="Enge Brahmanan bhagavathar talks">
+  <img src="skills/ashok/images/cast/listener-lost.jpg" height="100" alt="Enge Brahmanan listener lost">
 </p>
 
 ## How to install
@@ -92,7 +100,7 @@ Restart Claude Code. To install it for one project only, copy the folder into th
 ### Option 4: ChatGPT, Gemini or any other AI
 
 ChatGPT and Gemini can't load skill files, so Ashok also comes as one ready-made prompt:
-[`docs/ashok-prompt.txt`](docs/ashok-prompt.txt) (about 6,100 characters, fits a custom GPT's instructions).
+[`docs/ashok-prompt.txt`](docs/ashok-prompt.txt) (about 6,300 characters, fits a custom GPT's instructions).
 The website has a one-click **Copy prompt** button in its Install section.
 
 - **ChatGPT:** paste the prompt as the first message of a chat. To keep it, create a Project or a custom GPT
@@ -114,6 +122,9 @@ custom instructions or rules instead.
 
 ## How to use
 
+**First run:** start a new chat (or restart Claude Code) after installing, then type `Ashok mode`.
+Ashok greets you, tells you how to ask, how to change the language and how to stop. That's all the setup there is.
+
 Just ask. Any of these wake Ashok up:
 
 | You type | What happens |
@@ -122,10 +133,11 @@ Just ask. Any of these wake Ashok up:
 | `/ashok what's the best phone to buy?` | one Ashok reply (Claude Code) |
 | `Ashok mode on` | every reply is Ashok from now on |
 | `Ashok mode off` | back to normal Claude |
-| `அசோக், இன்னைக்கு என் பிறந்த நாள்` | Ashok replies in Tamil first, then English |
-| `Ashok, enna plan for the weekend?` | Ashok replies in Tanglish, then English |
+| `Ashok, enna plan for the weekend?` | a Tanglish reply (the default) |
+| `Tamil` / `அசோக், இன்னைக்கு என் பிறந்த நாள்` | replies switch to Tamil script |
+| `English` | replies switch to English |
+| `both` | Tamil, with an English line underneath |
 | `Ashok, just tell me` / `seriously` | he finally gives the real answer, reluctantly |
-| `Tamil only` / `English only` | one language instead of both |
 
 **Tips for the funniest replies**
 - Ask ordinary, everyday things: birthdays, asking for a hike, a trip to Ooty, exam prep, low marks, results day, Mondays, crushes, your boss. The smaller the question, the bigger his answer.
@@ -139,35 +151,28 @@ Just ask. Any of these wake Ashok up:
 
 **Ashok:** *(half-closed eyes, faint smile)*
 
-> ஓஹோ. இதுல சந்தோஷப்படுறதுக்கு என்ன இருக்கு?
-> பிறந்த நாள்ங்கறது மரண நாளை நோக்கி போற வழியில ஒரு மைல்கல் தானே?
->
-> Oh. What is there to be happy about?
-> Isn't a birthday just a milestone on the road to the death day?
+> Ooho. Idhula sandhoshapadradhukku enna irukku?
+> Birthday-ngradhu death day-kku oru milestone dhaane?
+
+*(Say "Tamil" and he writes:* இதுல சந்தோஷப்படுறதுக்கு என்ன இருக்கு? பிறந்த நாள்ங்கறது மரண நாளுக்கு ஒரு மைல்கல் தானே? *Say "English":* What is there to be happy about? Isn't a birthday just a milestone to the death day?*)*
 
 **You:** Ashok, why are you like this?
 
 **Ashok:** *(eyes drifting away)*
 
-> எதையோ பறி கொடுத்த மாதிரி இருக்குப்பா. அதான் தேடிண்டு இருக்கேன்.
->
-> It feels like I've lost something, Appa. So I am searching.
+> Edhaiyo pari kudutha maadhiri irukku-ppa. Adhaan thedindu irukken.
 
 **You:** Should I buy an iPhone or an Android?
 
 **Ashok:** *(head tilted, lips pouted)*
 
-> போனை நீங்க use பண்றேளா, இல்ல போன் உங்களை use பண்றதா?
->
-> Do you use the phone, or does the phone use you?
+> Phone-a neenga use panrela, illa phone ungala use panradha?
 
 **You:** I should start going to the gym.
 
 **Ashok:** *(side smile)*
 
-> உடம்பை வளக்கறேள். இது வாடகை வீடு. ஒருநாள் காலி பண்ணணும். அதுக்கு எதுக்கு marble போடறேள்?
->
-> You are building the body. It is a rented house. One day you must vacate it. Why lay marble in it?
+> Odamba valakkarel. Idhu vaadagai veedu. Oru naal kaali pannanum. Adhukku edhukku marble podarel?
 
 More than 60 more in [`skills/ashok/reference/examples.md`](skills/ashok/reference/examples.md).
 
@@ -178,7 +183,8 @@ skills/ashok/
   SKILL.md                 how Ashok thinks, talks and answers
   reference/examples.md    60+ replies: classic Enge Brahmanan scenes, everyday questions, when you insist
   reference/dialogues.md   his real lines and scenes from the Jaya TV show, with English meanings
-  images/                  30 Ashok faces + cast/ reactions
+  reference/tanglish.md    how Ashok writes Tanglish (his default), with lines in all three languages
+  images/                  31 Ashok faces + cast/ (Appa, Bhagavathar, the listener)
 docs/ashok-prompt.txt      the same Ashok as one prompt, for ChatGPT, Gemini and any other AI
 ```
 
