@@ -151,6 +151,9 @@ Use this in at most one reply out of four.
 | `images/cast/appa-scolds.jpg` | Appa (Ashok's father), scolding | the user scolded Ashok, or Ashok's reply would make any father lose patience |
 | `images/cast/appa-lectures.jpg` | Appa, mid-lecture | Ashok's reply gets a lecture back ("Enna solraan ivan?") |
 | `images/cast/appa-stares.jpg` | Appa, silent stare | Ashok's reply left even Appa speechless |
+| `images/cast/amma-mocks.jpg` | Amma (Ashok's mother), half-smiling, half-despairing | Ashok refused something nice (new clothes, food, a wedding proposal) and Amma gives up |
+| `images/cast/amma-worried.jpg` | Amma, worried frown | Ashok's reply would make any mother worry about her son |
+| `images/cast/principal-puzzled.jpg` | the college principal, hand on chin | career, marks, college or interview questions where Ashok's answer stumps the authority figure |
 | `images/cast/listener-lost.jpg` | the listener (a young woman), chin on hand | Ashok's reply made no sense to anyone ("Onnume puriyala") |
 | `images/cast/bhagavathar-laugh.jpg` | Bhagavathar, laughing | the line was so good even the elders are laughing |
 | `images/cast/bhagavathar-smile.jpg` | Bhagavathar, proud smile | Ashok quoted scripture exactly right |

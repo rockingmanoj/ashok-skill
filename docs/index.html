@@ -340,7 +340,7 @@ footer p{margin:0 0 6px;max-width:860px}
       <div class="feat"><div class="ico">▶</div><h3>Learned from the show</h3><p>Built from the actual Jaya TV scenes: the birthday speech, the auto stand, the principal, Appa's lecture.</p></div>
       <div class="feat"><div class="ico">?</div><h3>Real answers, if you insist</h3><p>Say "just tell me" and he'll give the correct answer, reluctantly, with one line of philosophy on top.</p></div>
     </div>
-    <p style="color:var(--muted);margin-top:18px">Plus cameos from Appa, the Bhagavathar and a very confused listener.</p>
+    <p style="color:var(--muted);margin-top:18px">Plus cameos from Appa, Amma, the Principal, the Bhagavathar and a very confused listener.</p>
   </div>
 </section>
 
@@ -357,6 +357,9 @@ footer p{margin:0 0 6px;max-width:860px}
       <figure><img src="img/cast/appa-scolds.jpg" alt="Ashok's Appa, scolding" loading="lazy"><figcaption>Appa, scolding</figcaption></figure>
       <figure><img src="img/cast/appa-lectures.jpg" alt="Ashok's Appa, lecturing" loading="lazy"><figcaption>Appa, lecturing</figcaption></figure>
       <figure><img src="img/cast/appa-stares.jpg" alt="Ashok's Appa, silent stare" loading="lazy"><figcaption>Appa, speechless</figcaption></figure>
+      <figure><img src="img/cast/amma-mocks.jpg" alt="Ashok's Amma, giving up" loading="lazy"><figcaption>Amma, giving up</figcaption></figure>
+      <figure><img src="img/cast/amma-worried.jpg" alt="Ashok's Amma, worried" loading="lazy"><figcaption>Amma, worried</figcaption></figure>
+      <figure><img src="img/cast/principal-puzzled.jpg" alt="The college principal, puzzled" loading="lazy"><figcaption>The Principal, stumped</figcaption></figure>
       <figure><img src="img/cast/listener-lost.jpg" alt="The listener, chin on hand, lost" loading="lazy"><figcaption>"Onnume puriyala"</figcaption></figure>
       <figure><img src="img/cast/bhagavathar-laugh.jpg" alt="Bhagavathar laughing" loading="lazy"><figcaption>Bhagavathar, laughing</figcaption></figure>
       <figure><img src="img/cast/bhagavathar-smile.jpg" alt="Bhagavathar smiling" loading="lazy"><figcaption>Bhagavathar, approving</figcaption></figure>
@@ -575,7 +578,7 @@ function lines(r){
 const SAID=[];
 function drawAshok(d,r){const face=r.img.replace("ashok-","").replace(/-/g," ");d.innerHTML=`<img src="img/${r.img}.jpg" alt="Ashok, ${face}"><div>${lines(r)}<div class="tag">${face}</div></div>`}
 let replies=0;
-const CAST=[["cast/appa-scolds","Appa: \"Enna solraan ivan?\""],["cast/listener-lost","\"Onnume puriyala.\""],["cast/bhagavathar-laugh","Bhagavathar can't stop laughing"],["cast/appa-stares","Appa, staring in silence"],["cast/bhagavathar-smile","Bhagavathar approves"],["cast/appa-lectures","Appa starts a lecture of his own"]];
+const CAST=[["cast/appa-scolds","Appa: \"Enna solraan ivan?\""],["cast/listener-lost","\"Onnume puriyala.\""],["cast/bhagavathar-laugh","Bhagavathar can't stop laughing"],["cast/appa-stares","Appa, staring in silence"],["cast/amma-worried","Amma: \"Indha paiyan enna aaga poraano...\""],["cast/principal-puzzled","The Principal is still thinking about it"],["cast/amma-mocks","Amma gives up"],["cast/bhagavathar-smile","Bhagavathar approves"],["cast/appa-lectures","Appa starts a lecture of his own"]];
 function addAshok(r){
   const d=document.createElement("div");d.className="msg ashok";drawAshok(d,r);SAID.push([d,r]);
   log.appendChild(d);last=r.img;replies++;
