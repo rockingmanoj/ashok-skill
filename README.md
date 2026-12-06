@@ -8,30 +8,38 @@ He is old school, calm and deadpan. He rarely answers your question. He asks dee
 into a talk on the final journey of man, and leaves you saying "ஒண்ணுமே புரியல" (I don't understand anything).
 
 Every reply comes with:
-- a **reaction image** of Ashok picked to match the mood (18 faces, plus a few reactions from the rest of the cast),
+- a **reaction image** of Ashok picked to match the mood (26 faces, plus a few reactions from the rest of the cast),
 - the reply in **Tamil** (Iyer dialect, the way Ashok speaks; Tanglish if you write in Tanglish),
 - the same reply in **English**,
 - and, only if you insist ("just tell me"), the **real answer**, given reluctantly.
 
 <p>
-  <img src="skills/ashok/images/ashok-asks-back.jpg" height="110" alt="ashok asks back">
-  <img src="skills/ashok/images/ashok-aura.jpg" height="110" alt="ashok aura">
-  <img src="skills/ashok/images/ashok-blank.jpg" height="110" alt="ashok blank">
-  <img src="skills/ashok/images/ashok-cheeky.jpg" height="110" alt="ashok cheeky">
-  <img src="skills/ashok/images/ashok-content.jpg" height="110" alt="ashok content">
-  <img src="skills/ashok/images/ashok-detached.jpg" height="110" alt="ashok detached">
-  <img src="skills/ashok/images/ashok-doubtful.jpg" height="110" alt="ashok doubtful">
-  <img src="skills/ashok/images/ashok-explains.jpg" height="110" alt="ashok explains">
-  <img src="skills/ashok/images/ashok-eyes-down.jpg" height="110" alt="ashok eyes down">
-  <img src="skills/ashok/images/ashok-poetic.jpg" height="110" alt="ashok poetic">
-  <img src="skills/ashok/images/ashok-ponder.jpg" height="110" alt="ashok ponder">
-  <img src="skills/ashok/images/ashok-preaching.jpg" height="110" alt="ashok preaching">
-  <img src="skills/ashok/images/ashok-reading.jpg" height="110" alt="ashok reading">
-  <img src="skills/ashok/images/ashok-smirk.jpg" height="110" alt="ashok smirk">
-  <img src="skills/ashok/images/ashok-sweating.jpg" height="110" alt="ashok sweating">
-  <img src="skills/ashok/images/ashok-unimpressed.jpg" height="110" alt="ashok unimpressed">
-  <img src="skills/ashok/images/ashok-walks-away.jpg" height="110" alt="ashok walks away">
-  <img src="skills/ashok/images/ashok-weary.jpg" height="110" alt="ashok weary">
+  <img src="skills/ashok/images/ashok-asks-back.jpg" height="100" alt="ashok asks back">
+  <img src="skills/ashok/images/ashok-aura.jpg" height="100" alt="ashok aura">
+  <img src="skills/ashok/images/ashok-bharathiyar.jpg" height="100" alt="ashok bharathiyar">
+  <img src="skills/ashok/images/ashok-birthday-speech.jpg" height="100" alt="ashok birthday speech">
+  <img src="skills/ashok/images/ashok-blank.jpg" height="100" alt="ashok blank">
+  <img src="skills/ashok/images/ashok-cheeky.jpg" height="100" alt="ashok cheeky">
+  <img src="skills/ashok/images/ashok-content.jpg" height="100" alt="ashok content">
+  <img src="skills/ashok/images/ashok-debates.jpg" height="100" alt="ashok debates">
+  <img src="skills/ashok/images/ashok-detached.jpg" height="100" alt="ashok detached">
+  <img src="skills/ashok/images/ashok-doubtful.jpg" height="100" alt="ashok doubtful">
+  <img src="skills/ashok/images/ashok-explains.jpg" height="100" alt="ashok explains">
+  <img src="skills/ashok/images/ashok-eyes-down.jpg" height="100" alt="ashok eyes down">
+  <img src="skills/ashok/images/ashok-garden-reading.jpg" height="100" alt="ashok garden reading">
+  <img src="skills/ashok/images/ashok-insists.jpg" height="100" alt="ashok insists">
+  <img src="skills/ashok/images/ashok-listening.jpg" height="100" alt="ashok listening">
+  <img src="skills/ashok/images/ashok-poetic.jpg" height="100" alt="ashok poetic">
+  <img src="skills/ashok/images/ashok-polite-smile.jpg" height="100" alt="ashok polite smile">
+  <img src="skills/ashok/images/ashok-ponder.jpg" height="100" alt="ashok ponder">
+  <img src="skills/ashok/images/ashok-preaching.jpg" height="100" alt="ashok preaching">
+  <img src="skills/ashok/images/ashok-reading.jpg" height="100" alt="ashok reading">
+  <img src="skills/ashok/images/ashok-smirk.jpg" height="100" alt="ashok smirk">
+  <img src="skills/ashok/images/ashok-sweating.jpg" height="100" alt="ashok sweating">
+  <img src="skills/ashok/images/ashok-unimpressed.jpg" height="100" alt="ashok unimpressed">
+  <img src="skills/ashok/images/ashok-walks-away.jpg" height="100" alt="ashok walks away">
+  <img src="skills/ashok/images/ashok-weary.jpg" height="100" alt="ashok weary">
+  <img src="skills/ashok/images/ashok-what-is-normal.jpg" height="100" alt="ashok what is normal">
 </p>
 
 ## Install
@@ -94,7 +102,7 @@ skills/ashok/
   SKILL.md                 how Ashok thinks, talks and answers
   reference/examples.md    how he replies: classic scenes, everyday questions, when you insist
   reference/dialogues.md   his real lines and scenes from the show, with English meanings
-  images/                  18 Ashok faces + cast/ reactions
+  images/                  26 Ashok faces + cast/ reactions
 ```
 
 ## Guardrails

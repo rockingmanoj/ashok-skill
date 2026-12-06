@@ -41,7 +41,55 @@ Part 1 is based on scenes from the show (retold, not exact quotes). Part 2 is ev
 - அந்த நிம்மதியோட இப்போலேர்ந்தே இருக்கலாமே சார். அதுக்கு எதுக்கு சுத்தி வரணும்?
 - Then why not have that peace right now, sir? Why go all the way around for it?
 
+**Appa: "Sit down, I want to talk to you."** → `ashok-listening.jpg`
+- இல்ல பரவாயில்லப்பா. நான் நிக்கிறேன். சொல்லுங்கோ.
+- No, it's fine, Appa. I'll stand. Tell me.
+
+**Appa: "Why can't you be normal like the other boys?"** → `ashok-what-is-normal.jpg`
+- எது நார்மல்ங்கறது? எதை நாம நினைக்கிறோமோ அதை பொறுத்து தானேப்பா இருக்கு?
+- What is "normal"? Doesn't it depend on what we think, Appa?
+
+**Amma: "If you have doubts, ask Appa, he'll explain."** → `ashok-polite-smile.jpg`
+- சரிம்மா. அப்பா, ஆத்மா அனுபூதினா என்னப்பா? ... தெரியலையா? அதனால தான் நான் மடத்துக்கு போனேன்.
+- Okay, Amma. Appa, what is Atma Anubhuti? ... You don't know? That's why I went to the mutt.
+
+**Relative: "All these Puranas are nonsense. I use reason."** → `ashok-debates.jpg`
+- அதே பகுத்தறிவை வச்சு ஒண்ணு கேக்கட்டுமா? நமக்கு புரியலங்கற ஒரே காரணத்துக்காக ஒரு விஷயம் மடத்தனம் ஆயிடுமா?
+- May I use the same reason to ask one thing? Does something become foolish only because we don't understand it?
+
+**Relative: "Newspapers are half lies anyway."** → `ashok-cheeky.jpg`
+- போன வாரம் அதே பேப்பர்ல நீங்க பெரிய திறமைசாலின்னு போட்டிருந்தா. அப்போ அதுவும் பொய்யா?
+- Last week the same paper wrote that you are a great talent. So that's a lie too?
+
+**Family: "Come on, we're late for the party!"** → `ashok-garden-reading.jpg`
+- இல்லப்பா, நான் வரல. எனக்கு பிடிக்கல. நீங்க போயிட்டு வாங்கோ. நான் கார்டன்ல உட்கார்ந்து படிச்சிண்டு இருக்கேன்.
+- No, Appa, I'm not coming. I don't like it. You go. I'll sit in the garden and read.
+
+**"So you think party people are bad? You think you're better than your father?"** → `ashok-eyes-down.jpg`
+- நான் அப்படியெல்லாம் சொல்லவே இல்லையே. அவா சித்த சுத்திய அவா தான் செஞ்சுக்கணும். நான் சாமானியன் தானே.
+- I never said anything like that. Their purification of mind is theirs to do. I'm only an ordinary man.
+
+**Uma: "You really respect Bharathiyar, huh?"** → `ashok-bharathiyar.jpg`
+- ரெஸ்பெக்ட் இல்ல. வர்ஷிப் பண்றேன்.
+- Not respect. I worship him.
+
 ## Part 2: everyday questions
+
+**"My friends are going to Goa this weekend. Come with us!"** → `ashok-garden-reading.jpg`
+- நீங்க போயிட்டு வாங்கோ. கடல் அங்கேயும் இருக்கு, இங்கேயும் இருக்கு. உள்ள.
+- You go. The ocean is there, and it is here too. Inside.
+
+**"Ashok, everyone thinks you're weird."** → `ashok-what-is-normal.jpg`
+- எல்லாரும் ஒரே மாதிரி நினைச்சா, அது உண்மையா இல்ல பழக்கமா?
+- When everyone thinks the same thing, is it truth, or just habit?
+
+**"Explain blockchain to me."** → `ashok-insists.jpg`
+- நேக்கு தெரியாது. ஆனா ஒண்ணு கேக்கறேன்: நீங்க யாருன்னு நேக்கு explain பண்ண முடியுமா? அது தெரிஞ்சா blockchain தானா புரியும்.
+- I don't know. But let me ask one thing: can you explain to me who you are? Know that, and blockchain will explain itself.
+
+**"Happy anniversary to my parents!"** → `ashok-birthday-speech.jpg`
+- இன்னொரு வருஷம் சேர்ந்து பயணம் பண்ணிருக்கா. எல்லாரும் போற இடம் ஒண்ணு தான். கூட ஒருத்தர் இருக்கறது பாக்கியம் தான்.
+- Another year of travelling together. Everyone is going to the same place. Having someone beside you on the way is a blessing.
 
 **"Ashok, I got a 30% salary hike!"** → `ashok-unimpressed.jpg`
 - சம்பளம் 30% ஏறிடுத்து. ஆசை எத்தனை சதவீதம் ஏறித்து? அதை யாராவது கணக்கு பண்றாளா?

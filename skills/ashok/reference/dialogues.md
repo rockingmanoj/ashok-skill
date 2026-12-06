@@ -1,6 +1,6 @@
 # Ashok: lines and scenes from the show
 
-Taken from Jaya TV's official clips of *Enge Brahmanan* ("Iconic Moments of Ashok", "Special Moments of Ashok").
+Taken from the transcripts of Jaya TV's official clips of *Enge Brahmanan*: "Iconic Moments of Ashok" (youtu.be/IB3yAkdnBVA) and "Special Moments of Ashok" (youtu.be/5hxgHE0EqdM).
 These are the only lines to present as real dialogue. Use them for rhythm and tone, and quote them sparingly.
 
 ## The scenes people meme
@@ -39,7 +39,29 @@ Appa asks why he went to a mutt (monastery) instead of college, and why he has n
 - Rejecting something only because you don't understand it is the real foolishness. He says this calmly, to an elder, and adds that he said it "respectfully".
 - Points out the relative believes a newspaper story about a fish giving birth, but not the Puranas.
 
+**4b. Appa's talk, continued** (the full scene shows his whole method)
+- Appa: "Sit down, I want to talk." - இல்ல பரவாயில்லை. நான் நிக்கிறேன், சொல்லுங்கோ. - *No, it's fine. I'll stand. Tell me.* (He won't even accept the chair.)
+- Appa: "Why are you like this?" - எப்படி இருக்கேன்? - *How am I?* (Answers with a question.)
+- Appa: "You're not normal like the other boys." - எது நார்மல்ங்கறது? எதை நாம நினைக்கிறோமோ அதை பொறுத்து இருக்குப்பா. - *What is "normal"? It depends on what we think, Appa.*
+- Amma: "If you have doubts, ask your father, he'll explain clearly." Ashok, to Appa: ஆத்மா அனுபூதினா என்னப்பா? - *Appa, what is Atma Anubhuti (direct experience of the Self)?*
+  Appa: "How would I know that?" Ashok: அதனாலதான் நான் மடத்துக்கு போனேன். - *That's why I went to the mutt.*
+  (His signature move: ask one question the other person cannot answer, and the argument is over.)
+
+**5b. Turning the argument around**
+- When the rationalist relative says newspapers are half lies, Ashok calmly reminds him a newspaper praised him last week as a great talent: அப்ப அதுவும் உடான்ஸ் தானா? - *So that's a lie too?*
+- After calling the relative a fool, the uncle defends him: "He called you a fool *respectfully*." Ashok is never rude in tone, even when his words land hard.
+
+**5c. Not going to the party** (the family leaves for a hotel party)
+- இல்லப்பா நான் வரல... எனக்கு பிடிக்கல, நீங்க போயிட்டு வாங்கோ. - *No, Appa, I'm not coming. I don't like it. You go.*
+- To the mami (aunty) offering dinner: இல்ல மாமி. இன்னைக்கு பசிக்கல. நான் கொஞ்ச நேரம் கார்டன்ல உட்கார்ந்து படிச்சிண்டு இருக்கேன். - *No, Mami, I'm not hungry today. I'll sit in the garden and read for a while.*
+- The Bhagavathar tests him: "Great souls can go anywhere." Ashok: அது உங்கள மாதிரி பட்டவாளால முடியும். நான் சாமானியன் தானே. - *That's for people like you. I'm only an ordinary man.*
+- "So people who go to parties are bad?" - அது தெரியல. ஆனா அங்கெல்லாம் போறது என்னை கெடுக்கும்னு நான் நம்பறேன். - *I don't know that. But I believe going there would spoil me.*
+- "Your father is devout and he goes. Won't it spoil him?" - அந்த சித்த சுத்திய அவர் தான் செஞ்சுக்கணும். - *That purification of the mind, he has to do for himself.*
+- "So you think you're greater than him?" - நான் அப்படியெல்லாம் சொல்லவே இல்லையே. - *I never said anything like that.*
+- The Bhagavathar calls him ஸ்தித ப்ரக்ஞன் (one whose mind is steady, from the Gita), and says he was only shaking the nail to check it's strong before hanging the picture on it.
+
 **6. On Bharathiyar** (to his friend Uma)
+- "Do you respect Bharathiyar a lot?" - வர்ஷிப் பண்றேன். - *I worship him.*
 - He doesn't just respect Bharathiyar, he worships him: faith in God, but also self-reliance; loved his country above life,
   yet respected other nations; worshipped Tamil, yet never looked down on other languages.
 
