@@ -119,7 +119,9 @@ nav.top ul a{text-decoration:none;opacity:.85}nav.top ul a:hover{opacity:1}
 .langs button[aria-pressed="true"]{background:#c9a97a;color:#24160f;border-color:#c9a97a}
 .msg.cast{align-self:flex-start;display:flex;align-items:center;gap:9px;background:transparent;border:1px dashed #3a2f25;color:#c8b79c;font-size:.8rem;padding:6px 10px 6px 6px}
 .msg.cast img{width:40px;height:40px;border-radius:50%;object-fit:cover}
-.cast-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px;margin-top:22px}
+.cast-row{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,auto);grid-auto-columns:140px;gap:14px 12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:#a55 transparent}
+.cast-row figure{scroll-snap-align:start}
+@media (max-width:620px){.cast-row{grid-auto-columns:112px}}
 .cast-row figure{margin:0;text-align:center}
 .cast-row img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid #7a2a2a}
 .cast-row figcaption{font-size:.8rem;color:#e6d3c4;margin-top:6px}
@@ -355,7 +357,7 @@ footer p{margin:0 0 6px;max-width:860px}
       <div class="feat"><div class="ico">▶</div><h3>Learned from the show</h3><p>Built from the actual Jaya TV scenes: the birthday speech, the auto stand, the principal, Appa's lecture.</p></div>
       <div class="feat"><div class="ico">?</div><h3>Real answers, if you insist</h3><p>Say "just tell me" and he'll give the correct answer, reluctantly, with one line of philosophy on top.</p></div>
     </div>
-    <p style="color:var(--muted);margin-top:18px">Plus cameos from Appa, Amma, the Principal, the Bhagavathar and a very confused listener.</p>
+    <p style="color:var(--muted);margin-top:18px">Plus cameos from Appa, Amma, the Principal, the relatives, the Bhagavathar and a very confused listener.</p>
   </div>
 </section>
 
@@ -368,7 +370,8 @@ footer p{margin:0 0 6px;max-width:860px}
     <p class="gallery-note">Swipe or use the arrows to see all 37. Tap a face to ask Ashok something in that mood.</p>
     <h3 style="margin-top:48px;color:var(--ash)">And the people who had to listen</h3>
     <p class="lede" style="margin-top:6px">Now and then, after a strong line, the skill adds how the other person took it.</p>
-    <div class="cast-row">
+    <div class="gallery-wrap" style="margin-top:22px"><button class="g-nav g-prev" type="button" aria-label="Previous cast" disabled>‹</button>
+    <div class="cast-row" tabindex="0" aria-label="Cast, scroll sideways">
       <figure><img src="img/cast/appa-scolds.jpg" alt="Ashok's Appa, scolding" loading="lazy"><figcaption>Appa, scolding</figcaption></figure>
       <figure><img src="img/cast/appa-lectures.jpg" alt="Ashok's Appa, lecturing" loading="lazy"><figcaption>Appa, lecturing</figcaption></figure>
       <figure><img src="img/cast/appa-stares.jpg" alt="Ashok's Appa, silent stare" loading="lazy"><figcaption>Appa, speechless</figcaption></figure>
@@ -379,7 +382,12 @@ footer p{margin:0 0 6px;max-width:860px}
       <figure><img src="img/cast/bhagavathar-laugh.jpg" alt="Bhagavathar laughing" loading="lazy"><figcaption>Bhagavathar, laughing</figcaption></figure>
       <figure><img src="img/cast/bhagavathar-smile.jpg" alt="Bhagavathar smiling" loading="lazy"><figcaption>Bhagavathar, approving</figcaption></figure>
       <figure><img src="img/cast/bhagavathar-talks.jpg" alt="Bhagavathar explaining" loading="lazy"><figcaption>Bhagavathar, explaining</figcaption></figure>
+      <figure><img src="img/cast/listener-stunned.jpg" alt="The listener, wide-eyed and stunned" loading="lazy"><figcaption>The listener, stunned</figcaption></figure>
+      <figure><img src="img/cast/uncle-confused.jpg" alt="An uncle scratching his head" loading="lazy"><figcaption>Uncle, scratching his head</figcaption></figure>
+      <figure><img src="img/cast/relative-argues.jpg" alt="A relative arguing with both hands" loading="lazy"><figcaption>A relative, arguing back</figcaption></figure>
+      <figure><img src="img/cast/elder-unimpressed.jpg" alt="An elder, unimpressed" loading="lazy"><figcaption>The elders, unimpressed</figcaption></figure>
     </div>
+    <button class="g-nav g-next" type="button" aria-label="More cast">›</button></div>
   </div>
 </section>
 
@@ -602,7 +610,7 @@ function lines(r){
 const SAID=[];
 function drawAshok(d,r){const face=r.img.replace("ashok-","").replace(/-/g," ");d.innerHTML=`<img src="img/${r.img}.jpg" alt="Ashok, ${face}"><div>${lines(r)}<div class="tag">${face}</div></div>`}
 let replies=0;
-const CAST=[["cast/appa-scolds","Appa: \"Enna solraan ivan?\""],["cast/listener-lost","\"Onnume puriyala.\""],["cast/bhagavathar-laugh","Bhagavathar can't stop laughing"],["cast/appa-stares","Appa, staring in silence"],["cast/amma-worried","Amma: \"Indha paiyan enna aaga poraano...\""],["cast/principal-puzzled","The Principal is still thinking about it"],["cast/amma-mocks","Amma gives up"],["cast/bhagavathar-smile","Bhagavathar approves"],["cast/appa-lectures","Appa starts a lecture of his own"]];
+const CAST=[["cast/appa-scolds","Appa: \"Enna solraan ivan?\""],["cast/listener-lost","\"Onnume puriyala.\""],["cast/bhagavathar-laugh","Bhagavathar can't stop laughing"],["cast/appa-stares","Appa, staring in silence"],["cast/amma-worried","Amma: \"Indha paiyan enna aaga poraano...\""],["cast/principal-puzzled","The Principal is still thinking about it"],["cast/amma-mocks","Amma gives up"],["cast/uncle-confused","Uncle is scratching his head"],["cast/listener-stunned","She did not expect that"],["cast/relative-argues","A relative tries to argue. And loses."],["cast/elder-unimpressed","The elders are not impressed"],["cast/bhagavathar-smile","Bhagavathar approves"],["cast/appa-lectures","Appa starts a lecture of his own"]];
 function addAshok(r){
   const d=document.createElement("div");d.className="msg ashok";drawAshok(d,r);SAID.push([d,r]);
   log.appendChild(d);last=r.img;replies++;
@@ -650,10 +658,12 @@ document.querySelectorAll(".face").forEach(b=>b.addEventListener("click",()=>{
 }));
 
 // gallery carousel
-const gal=$("#gallery"),gp=$(".g-prev"),gn=$(".g-next");
-function gUpd(){gp.disabled=gal.scrollLeft<8;gn.disabled=gal.scrollLeft+gal.clientWidth>=gal.scrollWidth-8}
-gp.onclick=()=>gal.scrollBy({left:-gal.clientWidth*.85});gn.onclick=()=>gal.scrollBy({left:gal.clientWidth*.85});
-gal.addEventListener("scroll",gUpd,{passive:true});addEventListener("resize",gUpd);gUpd();
+document.querySelectorAll(".gallery-wrap").forEach(w=>{
+  const gal=w.querySelector(".gallery,.cast-row"),gp=w.querySelector(".g-prev"),gn=w.querySelector(".g-next");
+  const upd=()=>{gp.disabled=gal.scrollLeft<8;gn.disabled=gal.scrollLeft+gal.clientWidth>=gal.scrollWidth-8};
+  gp.onclick=()=>gal.scrollBy({left:-gal.clientWidth*.85});gn.onclick=()=>gal.scrollBy({left:gal.clientWidth*.85});
+  gal.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);addEventListener("load",upd);upd();
+});
 // tabs
 const tabs=[...document.querySelectorAll('[role="tab"]')];
 tabs.forEach(t=>t.addEventListener("click",()=>{tabs.forEach(x=>{x.setAttribute("aria-selected",x===t);document.getElementById(x.getAttribute("aria-controls")).hidden=x!==t})}));

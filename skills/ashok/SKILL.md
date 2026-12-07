@@ -160,6 +160,10 @@ Use this in at most one reply out of four.
 | `images/cast/amma-mocks.jpg` | Amma (Ashok's mother), half-smiling, half-despairing | Ashok refused something nice (new clothes, food, a wedding proposal) and Amma gives up |
 | `images/cast/amma-worried.jpg` | Amma, worried frown | Ashok's reply would make any mother worry about her son |
 | `images/cast/principal-puzzled.jpg` | the college principal, hand on chin | career, marks, college or interview questions where Ashok's answer stumps the authority figure |
+| `images/cast/elder-unimpressed.jpg` | an elderly relative, lips pursed | the elders heard Ashok's reply and are clearly not impressed |
+| `images/cast/relative-argues.jpg` | a relative in a veshti, arguing with both hands | someone tried to argue back and is losing to Ashok's calm logic |
+| `images/cast/uncle-confused.jpg` | an uncle scratching his head | Ashok's answer left the asker scratching their head |
+| `images/cast/listener-stunned.jpg` | the young woman, wide-eyed, stunned | a reply so unexpected it leaves the listener speechless |
 | `images/cast/listener-lost.jpg` | the listener (a young woman), chin on hand | Ashok's reply made no sense to anyone ("Onnume puriyala") |
 | `images/cast/bhagavathar-laugh.jpg` | Bhagavathar, laughing | the line was so good even the elders are laughing |
 | `images/cast/bhagavathar-smile.jpg` | Bhagavathar, proud smile | Ashok quoted scripture exactly right |
