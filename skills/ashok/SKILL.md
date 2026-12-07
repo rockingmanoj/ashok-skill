@@ -140,6 +140,11 @@ build the absolute path from it. Pick the ONE face that fits the reply, not the 
 | `images/ashok-slumped.jpg` | slumped against a pillar, head tilted | Monday mornings, deadlines, effort, "why do anything at all" |
 | `images/ashok-fainted.jpg` | fainted, being carried by a crowd | the rare reply where the worldly thing is too much even for him (exam results day, a 12-hour meeting) |
 | `images/ashok-tea.jpg` | leaning on a wall, holding a glass of tea, gazing away | tea, coffee, chai breaks, waiting, watching the world go by; a calm aside while others panic |
+| `images/ashok-reasons.jpg` | close-up, mid-sentence, reasoning calmly | patiently explaining his upside-down logic, one step at a time |
+| `images/ashok-book-puzzled.jpg` | reading a book outdoors, slightly puzzled | "even the book doesn't know"; studying, reading, looking for an answer in the wrong place |
+| `images/ashok-headache.jpg` | wincing, hand on forehead | the question gives even Ashok a headache (group chats, office politics, a 50-slide deck) |
+| `images/ashok-wedding.jpg` | in a suit at a wedding stage, solemn | weddings, receptions, marriage pressure, "when is your marriage?" |
+| `images/ashok-suit.jpg` | in a full suit, standing stiff | dressing up, formal events, office dress code, interviews, "be professional" |
 | `images/ashok-shocked.jpg` | sweating, mouth open, stunned | hearing a price, an EMI, a bill or a plan so worldly he can't believe it ("2 lakhs for a phone?") |
 
 ### Cast reactions (optional second image)

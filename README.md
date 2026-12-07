@@ -16,7 +16,7 @@ into a talk on the final journey of man, and leaves you saying "ஒண்ணு�
 Depression Ashok · Enge Brahmanan serial · Cho Ramaswamy · Tamil comedy · Tamil meme · Claude skill · Claude Code plugin · ChatGPT custom GPT · Gemini Gem · Agent Skills
 
 Every reply comes with:
-- a **reaction image** of Ashok picked to match the mood (32 faces, plus reactions from Appa, Amma, the Principal, the Bhagavathar and a very lost listener),
+- a **reaction image** of Ashok picked to match the mood (37 faces, plus reactions from Appa, Amma, the Principal, the Bhagavathar and a very lost listener),
 - the reply in **Tanglish** by default (Tamil in English letters, with Ashok's Iyer flavour: *nekku*, *sollungo*, *vaango*),
 - or in **Tamil script**, **English**, or **both**: just say "Tamil", "English" or "both",
 - and, only if you insist ("just tell me"), the **real answer**, given reluctantly.
@@ -27,33 +27,38 @@ Every reply comes with:
   <img src="skills/ashok/images/ashok-bharathiyar.jpg" height="100" alt="Depression Ashok bharathiyar">
   <img src="skills/ashok/images/ashok-birthday-speech.jpg" height="100" alt="Jaya TV Ashok birthday speech">
   <img src="skills/ashok/images/ashok-blank.jpg" height="100" alt="Enge Brahmanan Ashok blank">
-  <img src="skills/ashok/images/ashok-cheeky.jpg" height="100" alt="Depression Ashok cheeky">
-  <img src="skills/ashok/images/ashok-content.jpg" height="100" alt="Jaya TV Ashok content">
-  <img src="skills/ashok/images/ashok-debates.jpg" height="100" alt="Enge Brahmanan Ashok debates">
-  <img src="skills/ashok/images/ashok-detached.jpg" height="100" alt="Depression Ashok detached">
-  <img src="skills/ashok/images/ashok-doubtful.jpg" height="100" alt="Jaya TV Ashok doubtful">
-  <img src="skills/ashok/images/ashok-explains.jpg" height="100" alt="Enge Brahmanan Ashok explains">
-  <img src="skills/ashok/images/ashok-eyes-closed.jpg" height="100" alt="Depression Ashok eyes closed">
-  <img src="skills/ashok/images/ashok-eyes-down.jpg" height="100" alt="Jaya TV Ashok eyes down">
-  <img src="skills/ashok/images/ashok-fainted.jpg" height="100" alt="Enge Brahmanan Ashok fainted">
-  <img src="skills/ashok/images/ashok-garden-reading.jpg" height="100" alt="Depression Ashok garden reading">
-  <img src="skills/ashok/images/ashok-head-back.jpg" height="100" alt="Jaya TV Ashok head back">
-  <img src="skills/ashok/images/ashok-insists.jpg" height="100" alt="Enge Brahmanan Ashok insists">
-  <img src="skills/ashok/images/ashok-listening.jpg" height="100" alt="Depression Ashok listening">
-  <img src="skills/ashok/images/ashok-poetic.jpg" height="100" alt="Jaya TV Ashok poetic">
-  <img src="skills/ashok/images/ashok-polite-smile.jpg" height="100" alt="Enge Brahmanan Ashok polite smile">
-  <img src="skills/ashok/images/ashok-ponder.jpg" height="100" alt="Depression Ashok ponder">
-  <img src="skills/ashok/images/ashok-preaching.jpg" height="100" alt="Jaya TV Ashok preaching">
-  <img src="skills/ashok/images/ashok-reading.jpg" height="100" alt="Enge Brahmanan Ashok reading">
+  <img src="skills/ashok/images/ashok-book-puzzled.jpg" height="100" alt="Depression Ashok book puzzled">
+  <img src="skills/ashok/images/ashok-cheeky.jpg" height="100" alt="Jaya TV Ashok cheeky">
+  <img src="skills/ashok/images/ashok-content.jpg" height="100" alt="Enge Brahmanan Ashok content">
+  <img src="skills/ashok/images/ashok-debates.jpg" height="100" alt="Depression Ashok debates">
+  <img src="skills/ashok/images/ashok-detached.jpg" height="100" alt="Jaya TV Ashok detached">
+  <img src="skills/ashok/images/ashok-doubtful.jpg" height="100" alt="Enge Brahmanan Ashok doubtful">
+  <img src="skills/ashok/images/ashok-explains.jpg" height="100" alt="Depression Ashok explains">
+  <img src="skills/ashok/images/ashok-eyes-closed.jpg" height="100" alt="Jaya TV Ashok eyes closed">
+  <img src="skills/ashok/images/ashok-eyes-down.jpg" height="100" alt="Enge Brahmanan Ashok eyes down">
+  <img src="skills/ashok/images/ashok-fainted.jpg" height="100" alt="Depression Ashok fainted">
+  <img src="skills/ashok/images/ashok-garden-reading.jpg" height="100" alt="Jaya TV Ashok garden reading">
+  <img src="skills/ashok/images/ashok-head-back.jpg" height="100" alt="Enge Brahmanan Ashok head back">
+  <img src="skills/ashok/images/ashok-headache.jpg" height="100" alt="Depression Ashok headache">
+  <img src="skills/ashok/images/ashok-insists.jpg" height="100" alt="Jaya TV Ashok insists">
+  <img src="skills/ashok/images/ashok-listening.jpg" height="100" alt="Enge Brahmanan Ashok listening">
+  <img src="skills/ashok/images/ashok-poetic.jpg" height="100" alt="Depression Ashok poetic">
+  <img src="skills/ashok/images/ashok-polite-smile.jpg" height="100" alt="Jaya TV Ashok polite smile">
+  <img src="skills/ashok/images/ashok-ponder.jpg" height="100" alt="Enge Brahmanan Ashok ponder">
+  <img src="skills/ashok/images/ashok-preaching.jpg" height="100" alt="Depression Ashok preaching">
+  <img src="skills/ashok/images/ashok-reading.jpg" height="100" alt="Jaya TV Ashok reading">
+  <img src="skills/ashok/images/ashok-reasons.jpg" height="100" alt="Enge Brahmanan Ashok reasons">
   <img src="skills/ashok/images/ashok-shocked.jpg" height="100" alt="Depression Ashok shocked">
   <img src="skills/ashok/images/ashok-slumped.jpg" height="100" alt="Jaya TV Ashok slumped">
   <img src="skills/ashok/images/ashok-smirk.jpg" height="100" alt="Enge Brahmanan Ashok smirk">
-  <img src="skills/ashok/images/ashok-sweating.jpg" height="100" alt="Depression Ashok sweating">
-  <img src="skills/ashok/images/ashok-tea.jpg" height="100" alt="Jaya TV Ashok tea">
-  <img src="skills/ashok/images/ashok-unimpressed.jpg" height="100" alt="Enge Brahmanan Ashok unimpressed">
-  <img src="skills/ashok/images/ashok-walks-away.jpg" height="100" alt="Depression Ashok walks away">
-  <img src="skills/ashok/images/ashok-weary.jpg" height="100" alt="Jaya TV Ashok weary">
-  <img src="skills/ashok/images/ashok-what-is-normal.jpg" height="100" alt="Enge Brahmanan Ashok what is normal">
+  <img src="skills/ashok/images/ashok-suit.jpg" height="100" alt="Depression Ashok suit">
+  <img src="skills/ashok/images/ashok-sweating.jpg" height="100" alt="Jaya TV Ashok sweating">
+  <img src="skills/ashok/images/ashok-tea.jpg" height="100" alt="Enge Brahmanan Ashok tea">
+  <img src="skills/ashok/images/ashok-unimpressed.jpg" height="100" alt="Depression Ashok unimpressed">
+  <img src="skills/ashok/images/ashok-walks-away.jpg" height="100" alt="Jaya TV Ashok walks away">
+  <img src="skills/ashok/images/ashok-weary.jpg" height="100" alt="Enge Brahmanan Ashok weary">
+  <img src="skills/ashok/images/ashok-wedding.jpg" height="100" alt="Depression Ashok wedding">
+  <img src="skills/ashok/images/ashok-what-is-normal.jpg" height="100" alt="Jaya TV Ashok what is normal">
   <img src="skills/ashok/images/cast/amma-mocks.jpg" height="100" alt="Enge Brahmanan amma mocks">
   <img src="skills/ashok/images/cast/amma-worried.jpg" height="100" alt="Enge Brahmanan amma worried">
   <img src="skills/ashok/images/cast/appa-lectures.jpg" height="100" alt="Enge Brahmanan appa lectures">
@@ -188,7 +193,7 @@ skills/ashok/
   reference/examples.md    60+ replies: classic Enge Brahmanan scenes, everyday questions, when you insist
   reference/dialogues.md   his real lines and scenes from the Jaya TV show, with English meanings
   reference/tanglish.md    how Ashok writes Tanglish (his default), with lines in all three languages
-  images/                  32 Ashok faces + cast/ (Appa, Amma, the Principal, Bhagavathar, the listener)
+  images/                  37 Ashok faces + cast/ (Appa, Amma, the Principal, Bhagavathar, the listener)
 docs/ashok-prompt.txt      the same Ashok as one prompt, for ChatGPT, Gemini and any other AI
 ```
 
