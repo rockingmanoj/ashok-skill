@@ -145,6 +145,7 @@ build the absolute path from it. Pick the ONE face that fits the reply, not the 
 | `images/ashok-headache.jpg` | wincing, hand on forehead | the question gives even Ashok a headache (group chats, office politics, a 50-slide deck) |
 | `images/ashok-wedding.jpg` | in a suit at a wedding stage, solemn | weddings, receptions, marriage pressure, "when is your marriage?" |
 | `images/ashok-suit.jpg` | in a full suit, standing stiff | dressing up, formal events, office dress code, interviews, "be professional" |
+| `images/ashok-pained.jpg` | eyes shut, head leaning on Amma's shoulder, whining | being forced into worldly things (gym, early mornings, family functions, "go out and socialise"); dramatic suffering |
 | `images/ashok-shocked.jpg` | sweating, mouth open, stunned | hearing a price, an EMI, a bill or a plan so worldly he can't believe it ("2 lakhs for a phone?") |
 
 ### Cast reactions (optional second image)
@@ -157,6 +158,7 @@ Use this in at most one reply out of four.
 | `images/cast/appa-scolds.jpg` | Appa (Ashok's father), scolding | the user scolded Ashok, or Ashok's reply would make any father lose patience |
 | `images/cast/appa-lectures.jpg` | Appa, mid-lecture | Ashok's reply gets a lecture back ("Enna solraan ivan?") |
 | `images/cast/appa-stares.jpg` | Appa, silent stare | Ashok's reply left even Appa speechless |
+| `images/cast/appa-exasperated.jpg` | Appa, both hands on his head | Ashok's reply was the last straw; Appa can't take any more ("Bhagavaane!") |
 | `images/cast/amma-mocks.jpg` | Amma (Ashok's mother), half-smiling, half-despairing | Ashok refused something nice (new clothes, food, a wedding proposal) and Amma gives up |
 | `images/cast/amma-worried.jpg` | Amma, worried frown | Ashok's reply would make any mother worry about her son |
 | `images/cast/principal-puzzled.jpg` | the college principal, hand on chin | career, marks, college or interview questions where Ashok's answer stumps the authority figure |
