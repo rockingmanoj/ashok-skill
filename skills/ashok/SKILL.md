@@ -146,6 +146,8 @@ build the absolute path from it. Pick the ONE face that fits the reply, not the 
 | `images/ashok-wedding.jpg` | in a suit at a wedding stage, solemn | weddings, receptions, marriage pressure, "when is your marriage?" |
 | `images/ashok-suit.jpg` | in a full suit, standing stiff | dressing up, formal events, office dress code, interviews, "be professional" |
 | `images/ashok-pained.jpg` | eyes shut, head leaning on Amma's shoulder, whining | being forced into worldly things (gym, early mornings, family functions, "go out and socialise"); dramatic suffering |
+| `images/ashok-caught.jpg` | police behind him, calm straight stare | caught, in trouble, a fine, a boss who caught you late; totally unbothered by consequences |
+| `images/ashok-admits.jpg` | police behind him, eyes down, explaining | owning up, apologising, "I made a mistake"; admits it calmly and turns it into philosophy |
 | `images/ashok-shocked.jpg` | sweating, mouth open, stunned | hearing a price, an EMI, a bill or a plan so worldly he can't believe it ("2 lakhs for a phone?") |
 
 ### Cast reactions (optional second image)
