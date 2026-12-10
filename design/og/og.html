@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,700&family=Hind+Madurai:wght@500;600;700&family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f1d98f;--wall2:#e7c56a;--maroon:#5a1414;--maroon2:#7a1f1c;--ash:#f7f1e6;--ink:#24160f;--leaf:#2f5d3a;
+--serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,sans-serif;--ta:"Hind Madurai",sans-serif;--mono:"JetBrains Mono",monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:630px;overflow:hidden;background:#000}
+.c{width:1200px;height:630px;position:relative;overflow:hidden;font-family:var(--sans);display:none}
+body[data-v="1"] .v1,body[data-v="2"] .v2,body[data-v="3"] .v3,body[data-v="4"] .v4,body[data-v="5"] .v5{display:block}
+img{display:block}
+.pill{display:inline-flex;align-items:center;gap:10px;font:700 24px var(--sans);border-radius:999px;padding:12px 24px}
+.tag{font:600 19px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.vib{display:inline-block;width:64px;height:6px;border-radius:4px;background:var(--ash);box-shadow:0 12px 0 var(--ash),0 24px 0 var(--ash)}
+
+/* V1 maroon split */
+.v1{background:var(--maroon);color:var(--ash)}
+.v1 .face{position:absolute;right:0;top:0;width:520px;height:630px;object-fit:cover;object-position:50% 20%}
+.v1 .fade{position:absolute;right:420px;top:0;width:120px;height:630px;background:linear-gradient(90deg,var(--maroon),rgba(90,20,20,0))}
+.v1 .txt{position:absolute;left:64px;top:52px;width:640px}
+.v1 .tag{color:var(--wall)}
+.v1 h1{font:900 104px/0.95 var(--serif);margin-top:22px;letter-spacing:-.02em}
+.v1 h1 em{font-style:italic;font-weight:700;color:var(--wall)}
+.v1 .sub{font:600 30px/1.3 var(--sans);margin-top:22px;color:#f1e2c8}
+.v1 .ta{font:600 26px/1.4 var(--ta);margin-top:20px;color:var(--wall);border-left:5px solid var(--wall);padding-left:18px}
+.v1 .pill{position:absolute;left:64px;bottom:40px;background:var(--wall);color:var(--maroon)}
+
+/* V2 chat */
+.v2{background:var(--wall)}
+.v2 .stripe{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,0) 0 118px,rgba(90,20,20,.05) 118px 120px)}
+.v2 .left{position:absolute;left:60px;top:56px;width:500px}
+.v2 .tag{color:var(--maroon2)}
+.v2 h1{font:900 92px/0.98 var(--serif);color:var(--maroon);margin-top:20px;letter-spacing:-.02em}
+.v2 h1 em{font-style:italic;font-weight:700;color:var(--ink)}
+.v2 .sub{font:600 27px/1.35 var(--sans);color:var(--ink);margin-top:20px}
+.v2 .pill{position:absolute;left:60px;bottom:50px;background:var(--maroon);color:var(--ash)}
+.v2 .phone{position:absolute;right:56px;top:40px;width:540px;height:550px;background:#efe6d6;border-radius:34px;box-shadow:0 30px 60px rgba(60,20,10,.28);overflow:hidden;border:6px solid var(--maroon)}
+.v2 .head{display:flex;align-items:center;gap:16px;background:var(--maroon);color:var(--ash);padding:16px 22px}
+.v2 .head img{width:60px;height:60px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:3px solid var(--wall)}
+.v2 .head b{font:800 26px var(--sans);display:block}.v2 .head span{font:500 17px var(--sans);color:#e8cfa8}
+.v2 .msgs{padding:20px 22px;display:flex;flex-direction:column;gap:16px}
+.v2 .m{max-width:86%;padding:12px 18px;border-radius:20px;font:600 23px/1.32 var(--sans)}
+.v2 .u{align-self:flex-end;background:#d9fdd3;color:#1b2a1b;border-bottom-right-radius:6px}
+.v2 .a{align-self:flex-start;background:#fff;color:var(--ink);border-bottom-left-radius:6px}
+.v2 .a i{display:block;font:500 19px/1.35 var(--sans);font-style:normal;color:#7a6656;margin-top:6px}
+.v2 .react{align-self:flex-start;width:130px;height:130px;border-radius:18px;object-fit:cover;object-position:50% 20%;border:4px solid #fff}
+
+/* V3 faces grid */
+.v3{background:var(--maroon)}
+.v3 .grid{position:absolute;right:0;top:0;width:640px;height:630px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:6px;background:var(--maroon)}
+.v3 .grid img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.v3 .shade{position:absolute;right:520px;top:0;width:120px;height:630px;background:linear-gradient(90deg,var(--maroon),rgba(90,20,20,0))}
+.v3 .txt{position:absolute;left:60px;top:60px;width:560px;color:var(--ash)}
+.v3 .tag{color:var(--wall)}
+.v3 .big{font:900 150px/0.85 var(--serif);color:var(--wall);margin-top:22px;letter-spacing:-.03em}
+.v3 h1{font:800 56px/1.02 var(--serif);margin-top:8px}
+.v3 .sub{font:600 26px/1.35 var(--sans);color:#f1e2c8;margin-top:20px}
+.v3 .pill{position:absolute;left:60px;bottom:50px;background:var(--wall);color:var(--maroon)}
+
+/* V4 meme poster */
+.v4{background:#111}
+.v4 .bg{position:absolute;inset:0;width:1200px;height:630px;object-fit:cover;object-position:50% 30%;filter:saturate(1.05)}
+.v4 .sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,6,6,.92) 0,rgba(20,6,6,.75) 42%,rgba(20,6,6,0) 72%)}
+.v4 .txt{position:absolute;left:60px;top:54px;width:640px;color:#fff}
+.v4 .tag{color:var(--wall)}
+.v4 h1{font:900 124px/0.9 var(--serif);margin-top:18px;letter-spacing:-.025em;text-shadow:0 4px 18px rgba(0,0,0,.5)}
+.v4 h1 span{color:var(--wall)}
+.v4 .ta{font:700 34px/1.35 var(--ta);margin-top:24px;color:#fff}
+.v4 .en{font:600 24px/1.35 var(--sans);color:#e9d9bd;margin-top:6px}
+.v4 .pill{position:absolute;left:60px;bottom:48px;background:var(--wall);color:var(--maroon)}
+.v4 .live{position:absolute;right:40px;top:40px;background:var(--maroon);color:var(--ash);font:700 20px var(--mono);letter-spacing:.12em;padding:10px 18px;border-radius:8px}
+
+/* V5 retro TV */
+.v5{background:radial-gradient(ellipse at 30% 40%,#f6e3a6 0,var(--wall) 45%,var(--wall2) 100%)}
+.v5 .tv{position:absolute;left:56px;top:70px;width:520px;height:470px;background:#4a2a18;border-radius:42px;padding:30px 30px 70px;box-shadow:0 26px 50px rgba(60,30,10,.35),inset 0 0 0 6px #6b3f24}
+.v5 .scr{width:100%;height:100%;border-radius:30px;overflow:hidden;position:relative;background:#000}
+.v5 .scr img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.v5 .scr:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.10) 0 2px,rgba(0,0,0,0) 2px 4px),radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
+.v5 .knobs{position:absolute;bottom:20px;right:40px;display:flex;gap:16px}.v5 .knobs i{width:30px;height:30px;border-radius:50%;background:#c9a46a;box-shadow:inset 0 -4px 0 #8a6a3a}
+.v5 .yr{position:absolute;left:40px;bottom:22px;font:700 20px var(--mono);color:#e8c98f;letter-spacing:.1em}
+.v5 .ant{position:absolute;left:250px;top:18px;width:4px;height:70px;background:#4a2a18;transform:rotate(-28deg);transform-origin:bottom}
+.v5 .ant2{position:absolute;left:290px;top:18px;width:4px;height:70px;background:#4a2a18;transform:rotate(28deg);transform-origin:bottom}
+.v5 .txt{position:absolute;left:630px;top:70px;width:520px}
+.v5 .tag{color:var(--maroon2)}
+.v5 h1{font:900 84px/0.98 var(--serif);color:var(--maroon);margin-top:18px;letter-spacing:-.02em}
+.v5 h1 em{font-style:italic;font-weight:700;color:var(--ink)}
+.v5 .sub{font:600 27px/1.35 var(--sans);color:var(--ink);margin-top:20px}
+.v5 .pill{position:absolute;left:630px;bottom:70px;background:var(--maroon);color:var(--ash)}
+</style></head>
+<body>
+<script>document.body.dataset.v=new URLSearchParams(location.search).get("v")||"1"</script>
+
+<!-- 1: maroon split, big name -->
+<div class="c v1">
+  <img class="face" src="../../docs/img/ashok-detached.jpg">
+  <div class="fade"></div>
+  <div class="txt">
+    <div class="tag">Jaya TV · Enge Brahmanan</div>
+    <h1>Ashok Anna<br><em>Kissa Kissa.</em></h1>
+    <p class="sub">Chat with Ashok in Claude, ChatGPT, Gemini.</p>
+    <p class="ta">இதுல சந்தோஷப்படுறதுக்கு என்ன இருக்கு?</p>
+  </div>
+  <span class="pill">ashokskill.in →</span>
+</div>
+
+<!-- 2: chat screen -->
+<div class="c v2">
+  <div class="stripe"></div>
+  <div class="left">
+    <div class="tag">Kissa Kissa Ashok · Jaya TV</div>
+    <h1>Chat with <em>Ashok Anna.</em></h1>
+    <p class="sub">Ask anything. He won't answer. He'll ask you something deeper.</p>
+  </div>
+  <span class="pill">ashokskill.in →</span>
+  <div class="phone">
+    <div class="head"><img src="../../docs/img/ashok-detached.jpg"><div><b>Ashok Anna</b><span>searching for something · since 2009</span></div></div>
+    <div class="msgs">
+      <div class="m u">Anna, I got a salary hike! 🎉</div>
+      <div class="m a">Hike-aa? Udambukku dhaan sambalam. Aathmaavukku yaaru kudukka poraa?<i>The body gets a salary. Who pays the soul?</i></div>
+      <img class="react" src="../../docs/img/ashok-smirk.jpg">
+    </div>
+  </div>
+</div>
+
+<!-- 3: faces grid -->
+<div class="c v3">
+  <div class="grid">
+    <img src="../../docs/img/ashok-weary.jpg"><img src="../../docs/img/ashok-smirk.jpg"><img src="../../docs/img/ashok-shocked.jpg">
+    <img src="../../docs/img/ashok-aura.jpg"><img src="../../docs/img/ashok-explains.jpg"><img src="../../docs/img/ashok-sweating.jpg">
+    <img src="../../docs/img/ashok-what-is-normal.jpg"><img src="../../docs/img/ashok-chuckles.jpg"><img src="../../docs/img/ashok-pained.jpg">
+  </div>
+  <div class="shade"></div>
+  <div class="txt">
+    <div class="tag">Jaya TV · Kissa Kissa Ashok</div>
+    <div class="big">43</div>
+    <h1>moods of Ashok Anna</h1>
+    <p class="sub">Now in your AI. Tanglish, Tamil or English replies, with the perfect face.</p>
+  </div>
+  <span class="pill">ashokskill.in →</span>
+</div>
+
+<!-- 4: meme poster -->
+<div class="c v4">
+  <img class="bg" src="../../docs/img/ashok-what-is-normal.jpg" style="object-position:50% 25%;left:420px;width:780px">
+  <div class="sh"></div>
+  <div class="txt">
+    <div class="tag">Ashok Jaya TV · Enge Brahmanan</div>
+    <h1>ASHOK<br><span>ANNA</span> AI</h1>
+    <p class="ta">"நாளைக்கு அது உன் கையில இல்லப்பா."</p>
+    <p class="en">Speak with Ashok. He won't answer, but he will ask.</p>
+  </div>
+  <span class="pill">Try it free · ashokskill.in</span>
+</div>
+
+<!-- 5: retro TV -->
+<div class="c v5">
+  <div class="ant"></div><div class="ant2"></div>
+  <div class="tv"><div class="scr"><img src="../../docs/img/ashok-shocked.jpg"></div><span class="yr">JAYA TV · 2009</span><div class="knobs"><i></i><i></i></div></div>
+  <div class="txt">
+    <div class="tag">Yenge Brahmanan is back</div>
+    <h1>Kissa Kissa Ashok, <em>now in your AI.</em></h1>
+    <p class="sub">Chat with Ashok Anna in Claude, ChatGPT &amp; Gemini. Free.</p>
+  </div>
+  <span class="pill">ashokskill.in →</span>
+</div>
+</body></html>
