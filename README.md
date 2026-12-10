@@ -4,15 +4,15 @@
 > *What is there to be happy about?*
 
 **Ashok Mode** is a free, fan-made AI skill (Claude, ChatGPT, Gemini, Cursor and more) that replies to any question the way **Ashok** from **Jaya TV's
-*Enge Brahmanan*** (2009, story by Cho Ramaswamy) would. This is the trending "Depression Ashok" / Kissa Ashok
+*Enge Brahmanan*** (2009, story by Cho Ramaswamy) would. This is the trending "Depression Ashok" (Ashok Anna, Kissa Kissa Ashok)
 from Instagram reels, the old-school Jaya TV comedy that went viral again in 2026.
 
-**🌐 Website and live demo: [rockingmanoj.github.io/ashok-skill](https://rockingmanoj.github.io/ashok-skill/)** (try asking Ashok a question right in your browser)
+**🌐 Website and live demo: [ashokskill.in](https://ashokskill.in/)** (chat with Ashok right in your browser)
 
 He is calm and deadpan. He rarely answers your question. He asks deeper questions back, turns a birthday wish
 into a talk on the final journey of man, and leaves you saying "ஒண்ணுமே புரியல" (I don't understand anything).
 
-**Keywords:** Ashok · Kissa Ashok · Ashok Enge Brahmanan · Jaya TV Enge Brahmanan · Jaya TV Ashok · Jaya TV comedy ·
+**Keywords:** Ashok · Ashok Ashok Anna · Ashok Anna · Kissa Kissa Ashok · Kissa Ashok · Yenge Brahmanan · Ashok Anna fans · Ashok Jaya TV · Chat with Ashok · Speak with Ashok · Ashok Enge Brahmanan · Jaya TV Enge Brahmanan · Jaya TV Ashok · Jaya TV comedy ·
 Depression Ashok · Enge Brahmanan serial · Cho Ramaswamy · Tamil comedy · Tamil meme · Claude skill · Claude Code plugin · ChatGPT custom GPT · Gemini Gem · Agent Skills
 
 Every reply comes with:
