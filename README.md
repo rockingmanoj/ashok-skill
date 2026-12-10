@@ -16,7 +16,7 @@ into a talk on the final journey of man, and leaves you saying "ஒண்ணு�
 Depression Ashok · Enge Brahmanan serial · Cho Ramaswamy · Tamil comedy · Tamil meme · Claude skill · Claude Code plugin · ChatGPT custom GPT · Gemini Gem · Agent Skills
 
 Every reply comes with:
-- a **reaction image** of Ashok picked to match the mood (40 faces, plus reactions from Appa, Amma, the Principal, the relatives, the Bhagavathar and a very lost listener),
+- a **reaction image** of Ashok picked to match the mood (43 faces, plus reactions from Appa, Amma, the Principal, the relatives, the Bhagavathar and a very lost listener),
 - the reply in **Tanglish** by default (Tamil in English letters, with Ashok's Iyer flavour: *nekku*, *sollungo*, *vaango*),
 - or in **Tamil script**, **English**, or **both**: just say "Tamil", "English" or "both",
 - and, only if you insist ("just tell me"), the **real answer**, given reluctantly.
@@ -39,6 +39,9 @@ Every reply comes with:
   <img src="skills/ashok/images/ashok-fainted.jpg" height="100" alt="Depression Ashok fainted">
   <img src="skills/ashok/images/ashok-garden-reading.jpg" height="100" alt="Jaya TV Ashok garden reading">
   <img src="skills/ashok/images/ashok-head-back.jpg" height="100" alt="Enge Brahmanan Ashok head back">
+  <img src="skills/ashok/images/ashok-chuckles.jpg" height="100" alt="Enge Brahmanan Ashok chuckles">
+  <img src="skills/ashok/images/ashok-worried.jpg" height="100" alt="Depression Ashok worried">
+  <img src="skills/ashok/images/ashok-protests.jpg" height="100" alt="Jaya TV Ashok protests">
   <img src="skills/ashok/images/ashok-caught.jpg" height="100" alt="Enge Brahmanan Ashok caught">
   <img src="skills/ashok/images/ashok-admits.jpg" height="100" alt="Jaya TV Ashok admits">
   <img src="skills/ashok/images/ashok-pained.jpg" height="100" alt="Depression Ashok pained">
@@ -63,6 +66,8 @@ Every reply comes with:
   <img src="skills/ashok/images/ashok-wedding.jpg" height="100" alt="Depression Ashok wedding">
   <img src="skills/ashok/images/ashok-what-is-normal.jpg" height="100" alt="Jaya TV Ashok what is normal">
   <img src="skills/ashok/images/cast/amma-mocks.jpg" height="100" alt="Enge Brahmanan amma mocks">
+  <img src="skills/ashok/images/cast/amma-advises.jpg" height="100" alt="Enge Brahmanan amma advises">
+  <img src="skills/ashok/images/cast/amma-serious.jpg" height="100" alt="Enge Brahmanan amma serious">
   <img src="skills/ashok/images/cast/amma-worried.jpg" height="100" alt="Enge Brahmanan amma worried">
   <img src="skills/ashok/images/cast/appa-exasperated.jpg" height="100" alt="Enge Brahmanan appa exasperated">
   <img src="skills/ashok/images/cast/appa-lectures.jpg" height="100" alt="Enge Brahmanan appa lectures">
@@ -201,7 +206,7 @@ skills/ashok/
   reference/examples.md    60+ replies: classic Enge Brahmanan scenes, everyday questions, when you insist
   reference/dialogues.md   his real lines and scenes from the Jaya TV show, with English meanings
   reference/tanglish.md    how Ashok writes Tanglish (his default), with lines in all three languages
-  images/                  40 Ashok faces + cast/ (Appa, Amma, the Principal, relatives, Bhagavathar, the listener)
+  images/                  43 Ashok faces + cast/ (Appa, Amma, the Principal, relatives, Bhagavathar, the listener)
 docs/ashok-prompt.txt      the same Ashok as one prompt, for ChatGPT, Gemini and any other AI
 ```
 

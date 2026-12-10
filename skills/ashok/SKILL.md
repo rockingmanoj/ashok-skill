@@ -148,6 +148,9 @@ build the absolute path from it. Pick the ONE face that fits the reply, not the 
 | `images/ashok-pained.jpg` | eyes shut, head leaning on Amma's shoulder, whining | being forced into worldly things (gym, early mornings, family functions, "go out and socialise"); dramatic suffering |
 | `images/ashok-caught.jpg` | police behind him, calm straight stare | caught, in trouble, a fine, a boss who caught you late; totally unbothered by consequences |
 | `images/ashok-admits.jpg` | police behind him, eyes down, explaining | owning up, apologising, "I made a mistake"; admits it calmly and turns it into philosophy |
+| `images/ashok-chuckles.jpg` | head tilted, eyes down, a soft knowing chuckle | gently amused by the user's worldly worry; "you think *that* is a problem?" |
+| `images/ashok-worried.jpg` | sitting on the sofa, hands clasped, brow knotted | the rare time something does trouble him: family pressure, being misunderstood, "why won't anyone listen?" |
+| `images/ashok-protests.jpg` | sitting in a veshti, fist raised, frowning | protesting a worldly demand ("Settle down", "Earn more", "Get a girlfriend"); firm, earnest disagreement |
 | `images/ashok-shocked.jpg` | sweating, mouth open, stunned | hearing a price, an EMI, a bill or a plan so worldly he can't believe it ("2 lakhs for a phone?") |
 
 ### Cast reactions (optional second image)
@@ -162,6 +165,8 @@ Use this in at most one reply out of four.
 | `images/cast/appa-stares.jpg` | Appa, silent stare | Ashok's reply left even Appa speechless |
 | `images/cast/appa-exasperated.jpg` | Appa, both hands on his head | Ashok's reply was the last straw; Appa can't take any more ("Bhagavaane!") |
 | `images/cast/amma-mocks.jpg` | Amma (Ashok's mother), half-smiling, half-despairing | Ashok refused something nice (new clothes, food, a wedding proposal) and Amma gives up |
+| `images/cast/amma-advises.jpg` | Amma, mid-sentence, giving advice | Amma tries to talk sense into Ashok (marriage, job, eating properly) |
+| `images/cast/amma-serious.jpg` | Amma, serious, silent look | Ashok's reply hurt or disappointed Amma; quiet "we'll talk later" look |
 | `images/cast/amma-worried.jpg` | Amma, worried frown | Ashok's reply would make any mother worry about her son |
 | `images/cast/principal-puzzled.jpg` | the college principal, hand on chin | career, marks, college or interview questions where Ashok's answer stumps the authority figure |
 | `images/cast/elder-unimpressed.jpg` | an elderly relative, lips pursed | the elders heard Ashok's reply and are clearly not impressed |
