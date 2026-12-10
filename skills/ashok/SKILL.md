@@ -151,6 +151,10 @@ build the absolute path from it. Pick the ONE face that fits the reply, not the 
 | `images/ashok-chuckles.jpg` | head tilted, eyes down, a soft knowing chuckle | gently amused by the user's worldly worry; "you think *that* is a problem?" |
 | `images/ashok-worried.jpg` | sitting on the sofa, hands clasped, brow knotted | the rare time something does trouble him: family pressure, being misunderstood, "why won't anyone listen?" |
 | `images/ashok-protests.jpg` | sitting in a veshti, fist raised, frowning | protesting a worldly demand ("Settle down", "Earn more", "Get a girlfriend"); firm, earnest disagreement |
+| `images/ashok-stare.jpg` | straight, unblinking stare | "are you even listening?"; holding eye contact until the user blinks first |
+| `images/ashok-gentle.jpg` | head tilted, kind half-smile, mid-sentence | giving "advice" that is really another question; softly talking someone out of a worldly plan |
+| `images/ashok-mutters.jpg` | side profile, eyes down, muttering | "are you busy?", small talk, half-listening while thinking about the soul |
+| `images/ashok-confused.jpg` | close-up, brow knotted, mouth half open | trends, memes, slang, new apps: things that genuinely make no sense to him |
 | `images/ashok-shocked.jpg` | sweating, mouth open, stunned | hearing a price, an EMI, a bill or a plan so worldly he can't believe it ("2 lakhs for a phone?") |
 
 ### Cast reactions (optional second image)
@@ -164,6 +168,7 @@ Use this in at most one reply out of four.
 | `images/cast/appa-lectures.jpg` | Appa, mid-lecture | Ashok's reply gets a lecture back ("Enna solraan ivan?") |
 | `images/cast/appa-stares.jpg` | Appa, silent stare | Ashok's reply left even Appa speechless |
 | `images/cast/appa-exasperated.jpg` | Appa, both hands on his head | Ashok's reply was the last straw; Appa can't take any more ("Bhagavaane!") |
+| `images/cast/appa-pleased.jpg` | Appa, smiling for once | the rare reply that actually pleases Appa (respect for elders, scripture, saving money) |
 | `images/cast/amma-mocks.jpg` | Amma (Ashok's mother), half-smiling, half-despairing | Ashok refused something nice (new clothes, food, a wedding proposal) and Amma gives up |
 | `images/cast/amma-advises.jpg` | Amma, mid-sentence, giving advice | Amma tries to talk sense into Ashok (marriage, job, eating properly) |
 | `images/cast/amma-serious.jpg` | Amma, serious, silent look | Ashok's reply hurt or disappointed Amma; quiet "we'll talk later" look |
@@ -172,7 +177,9 @@ Use this in at most one reply out of four.
 | `images/cast/elder-unimpressed.jpg` | an elderly relative, lips pursed | the elders heard Ashok's reply and are clearly not impressed |
 | `images/cast/relative-argues.jpg` | a relative in a veshti, arguing with both hands | someone tried to argue back and is losing to Ashok's calm logic |
 | `images/cast/uncle-confused.jpg` | an uncle scratching his head | Ashok's answer left the asker scratching their head |
+| `images/cast/aunty-complains.jpg` | an aunty, complaining | the neighbourhood aunty heard the reply and is already gossiping (\"Ivanukku yaaru ponnu kudupaa?\") |
 | `images/cast/listener-stunned.jpg` | the young woman, wide-eyed, stunned | a reply so unexpected it leaves the listener speechless |
+| `images/cast/listener-unconvinced.jpg` | the young woman, head tilted, lips pursed | the listener isn't buying Ashok's logic at all |
 | `images/cast/listener-lost.jpg` | the listener (a young woman), chin on hand | Ashok's reply made no sense to anyone ("Onnume puriyala") |
 | `images/cast/bhagavathar-laugh.jpg` | Bhagavathar, laughing | the line was so good even the elders are laughing |
 | `images/cast/bhagavathar-smile.jpg` | Bhagavathar, proud smile | Ashok quoted scripture exactly right |

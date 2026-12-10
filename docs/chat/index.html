@@ -20,7 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:url" content="https://ashokskill.in/chat/">
 <meta property="og:site_name" content="Ashok Mode">
 <meta property="og:title" content="Chat with Ashok Anna. He will not answer.">
-<meta property="og:description" content="Ask Jaya TV's Enge Brahmanan Ashok anything. Tanglish, Tamil or English replies, 43 faces, and Appa and Amma reacting live.">
+<meta property="og:description" content="Ask Jaya TV's Enge Brahmanan Ashok anything. Tanglish, Tamil or English replies, 47 faces, and Appa and Amma reacting live.">
 <meta property="og:image" content="https://ashokskill.in/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -256,8 +256,8 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const log=$("#log");
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
 const ALL=[...R,...R2], FB=[...FALLBACK,...FALLBACK2].sort(()=>Math.random()-.5);
-const NAMES={appa:"Appa",amma:"Amma",principal:"The Principal",bhagavathar:"Bhagavathar",listener:"The listener",uncle:"Uncle",relative:"A relative",elder:"The elders"};
-const FAMILY=[["cast/appa-scolds","Appa: \"Enna solraan ivan?\""],["cast/amma-worried","Amma: \"Indha paiyan enna aaga poraano...\""],["cast/appa-stares","Appa, staring in silence"],["cast/amma-mocks","Amma gives up"],["cast/appa-lectures","Appa starts a lecture of his own"],["cast/amma-advises","Amma: \"Konjam yosichu paaru da...\""],["cast/listener-lost","\"Onnume puriyala.\""],["cast/appa-exasperated","Appa: \"Bhagavaane!\""],["cast/amma-serious","Amma goes quiet"],["cast/bhagavathar-laugh","Bhagavathar can't stop laughing"],["cast/uncle-confused","Uncle is scratching his head"],["cast/principal-puzzled","The Principal is still thinking about it"],["cast/listener-stunned","She did not expect that"],["cast/elder-unimpressed","The elders are not impressed"],["cast/relative-argues","A relative tries to argue. And loses."],["cast/bhagavathar-smile","Bhagavathar approves"]];
+const NAMES={appa:"Appa",amma:"Amma",principal:"The Principal",bhagavathar:"Bhagavathar",listener:"The listener",uncle:"Uncle",relative:"A relative",elder:"The elders",aunty:"Aunty"};
+const FAMILY=[["cast/appa-scolds","Appa: \"Enna solraan ivan?\""],["cast/amma-worried","Amma: \"Indha paiyan enna aaga poraano...\""],["cast/appa-stares","Appa, staring in silence"],["cast/amma-mocks","Amma gives up"],["cast/appa-lectures","Appa starts a lecture of his own"],["cast/amma-advises","Amma: \"Konjam yosichu paaru da...\""],["cast/listener-lost","\"Onnume puriyala.\""],["cast/appa-exasperated","Appa: \"Bhagavaane!\""],["cast/amma-serious","Amma goes quiet"],["cast/bhagavathar-laugh","Bhagavathar can't stop laughing"],["cast/uncle-confused","Uncle is scratching his head"],["cast/principal-puzzled","The Principal is still thinking about it"],["cast/listener-stunned","She did not expect that"],["cast/elder-unimpressed","The elders are not impressed"],["cast/relative-argues","A relative tries to argue. And loses."],["cast/bhagavathar-smile","Bhagavathar approves"],["cast/appa-pleased","Appa, for once, is pleased"],["cast/listener-unconvinced","She's not buying it"],["cast/aunty-complains","Aunty: \"Ivanukku yaaru ponnu kudupaa?\""]];
 const FOLLOW=[
   {ta:"யோசிங்கோ.",tl:"Yosinga.",en:"Think about it."},
   {ta:"இப்போ சந்தோஷமா?",tl:"Ippo sandhoshamaa?",en:"Happy now?"},
@@ -267,7 +267,7 @@ const FOLLOW=[
   {ta:"பதில் கிடைச்சுதா? கிடைக்கலைன்னா அது தான் பதில்.",tl:"Badhil kidaichudhaa? Kidaikkalainnaa adhu dhaan badhil.",en:"Did you get an answer? If not, that is the answer."}
 ];
 const STATUS=["Ashok is thinking","Ashok is contemplating the self","Ashok typed, deleted, and is staring at the wall","Ashok is searching for something","Ashok is asking himself first","Ashok is reading the Gita for this","Ashok is wondering who is asking"];
-const POOL=["Happy birthday Ashok!","I got a salary hike","Should I quit my job?","When is your marriage?","Exam tomorrow, not studied","I scored low marks","Going on a trip to Ooty","It's Monday again","CSK won the match!","I want to buy a car","Should I buy a house?","My crush left me on seen","I'm starting a startup","What will people say?","Tell me a joke","Who are you?","My manager is toxic","I'm going onsite to USA","Amma is asking me to eat","Appa scolded me","Tea or coffee?","I lost money in stocks","Hair fall is too much","Bro, what's up?","Can I borrow some money?","Recommend a Netflix series","I want to lose weight","Should I get a dog?","I'm so bored","How do I install the real Ashok?"];
+const POOL=["Happy birthday Ashok!","I got a salary hike","Should I quit my job?","When is your marriage?","Exam tomorrow, not studied","I scored low marks","Going on a trip to Ooty","It's Monday again","CSK won the match!","I want to buy a car","Should I buy a house?","My crush left me on seen","I'm starting a startup","What will people say?","Tell me a joke","Who are you?","My manager is toxic","I'm going onsite to USA","Amma is asking me to eat","Appa scolded me","Tea or coffee?","I lost money in stocks","Hair fall is too much","Bro, what's up?","Can I borrow some money?","Recommend a Netflix series","I want to lose weight","Should I get a dog?","I'm so bored","How do I install the real Ashok?","Are you busy right now?","Have you seen the new trend?","Give me some advice, Anna"];
 
 let LANG=localStorage.getItem("ashokLang")||"tl", replies=0, confusion=8, busy=false, lastQ=[], used=new Map(), fbI=0, asked=new Set();
 const SAID=[];
