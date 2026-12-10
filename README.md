@@ -7,7 +7,9 @@
 *Enge Brahmanan*** (2009, story by Cho Ramaswamy) would. This is the trending "Depression Ashok" (Ashok Anna, Kissa Kissa Ashok)
 from Instagram reels, the old-school Jaya TV comedy that went viral again in 2026.
 
-**🌐 Website and live demo: [ashokskill.in](https://ashokskill.in/)** (chat with Ashok right in your browser)
+**💬 Chat with Ashok: [ashokskill.in/chat](https://ashokskill.in/chat/)** (full chat in your browser, no install)
+
+**🌐 Website: [ashokskill.in](https://ashokskill.in/)**
 
 He is calm and deadpan. He rarely answers your question. He asks deeper questions back, turns a birthday wish
 into a talk on the final journey of man, and leaves you saying "ஒண்ணுமே புரியல" (I don't understand anything).
