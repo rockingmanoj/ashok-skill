@@ -20,7 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:url" content="https://ashokskill.in/chat/">
 <meta property="og:site_name" content="Ashok Mode">
 <meta property="og:title" content="Chat with Ashok Anna. He will not answer.">
-<meta property="og:description" content="Ask Jaya TV's Enge Brahmanan Ashok anything. Tanglish, Tamil or English replies, 47 faces, and Appa and Amma reacting live.">
+<meta property="og:description" content="Ask Jaya TV's Enge Brahmanan Ashok anything. Tanglish, Tamil or English replies, 53 faces, and Appa and Amma reacting live.">
 <meta property="og:image" content="https://ashokskill.in/img/og-chat.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -250,14 +250,14 @@ a{color:inherit}
 <div class="veil light" id="light" role="dialog" aria-modal="true"><figure><img id="lightImg" alt=""><figcaption id="lightCap"></figcaption></figure></div>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="brain.js?v=2"></script>
+<script src="brain.js?v=3"></script>
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const log=$("#log");
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
 const ALL=[...R,...R2], FB=[...FALLBACK,...FALLBACK2].sort(()=>Math.random()-.5);
 const NAMES={appa:"Appa",amma:"Amma",principal:"The Principal",bhagavathar:"Bhagavathar",listener:"The listener",uncle:"Uncle",relative:"A relative",elder:"The elders",aunty:"Aunty"};
-const FAMILY=[["cast/appa-scolds","Appa: \"Enna solraan ivan?\""],["cast/amma-worried","Amma: \"Indha paiyan enna aaga poraano...\""],["cast/appa-stares","Appa, staring in silence"],["cast/amma-mocks","Amma gives up"],["cast/appa-lectures","Appa starts a lecture of his own"],["cast/amma-advises","Amma: \"Konjam yosichu paaru da...\""],["cast/listener-lost","\"Onnume puriyala.\""],["cast/appa-exasperated","Appa: \"Bhagavaane!\""],["cast/amma-serious","Amma goes quiet"],["cast/bhagavathar-laugh","Bhagavathar can't stop laughing"],["cast/uncle-confused","Uncle is scratching his head"],["cast/principal-puzzled","The Principal is still thinking about it"],["cast/listener-stunned","She did not expect that"],["cast/elder-unimpressed","The elders are not impressed"],["cast/relative-argues","A relative tries to argue. And loses."],["cast/bhagavathar-smile","Bhagavathar approves"],["cast/appa-pleased","Appa, for once, is pleased"],["cast/listener-unconvinced","She's not buying it"],["cast/aunty-complains","Aunty: \"Ivanukku yaaru ponnu kudupaa?\""]];
+const FAMILY=[["cast/appa-scolds","Appa: \"Enna solraan ivan?\""],["cast/amma-worried","Amma: \"Indha paiyan enna aaga poraano...\""],["cast/appa-stares","Appa, staring in silence"],["cast/amma-mocks","Amma gives up"],["cast/appa-lectures","Appa starts a lecture of his own"],["cast/amma-advises","Amma: \"Konjam yosichu paaru da...\""],["cast/listener-lost","\"Onnume puriyala.\""],["cast/appa-exasperated","Appa: \"Bhagavaane!\""],["cast/amma-serious","Amma goes quiet"],["cast/bhagavathar-laugh","Bhagavathar can't stop laughing"],["cast/uncle-confused","Uncle is scratching his head"],["cast/principal-puzzled","The Principal is still thinking about it"],["cast/listener-stunned","She did not expect that"],["cast/elder-unimpressed","The elders are not impressed"],["cast/relative-argues","A relative tries to argue. And loses."],["cast/bhagavathar-smile","Bhagavathar approves"],["cast/appa-pleased","Appa, for once, is pleased"],["cast/listener-unconvinced","She's not buying it"],["cast/aunty-complains","Aunty: \"Ivanukku yaaru ponnu kudupaa?\""],["cast/uncle-facepalm", "Uncle: \"Naanum ivan maadhiri pesa aarambichiduven.\""],["cast/amma-pleads", "Amma: \"Engala vittuttu enga da pona?\""],["cast/amma-sideeye", "Amma's side-eye"],["cast/appa-hurt", "Appa, quietly hurt"],["cast/appa-sighs", "Appa sighs. Again."]];
 const FOLLOW=[
   {ta:"யோசிங்கோ.",tl:"Yosinga.",en:"Think about it."},
   {ta:"இப்போ சந்தோஷமா?",tl:"Ippo sandhoshamaa?",en:"Happy now?"},

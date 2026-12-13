@@ -155,6 +155,12 @@ build the absolute path from it. Pick the ONE face that fits the reply, not the 
 | `images/ashok-gentle.jpg` | head tilted, kind half-smile, mid-sentence | giving "advice" that is really another question; softly talking someone out of a worldly plan |
 | `images/ashok-mutters.jpg` | side profile, eyes down, muttering | "are you busy?", small talk, half-listening while thinking about the soul |
 | `images/ashok-confused.jpg` | close-up, brow knotted, mouth half open | trends, memes, slang, new apps: things that genuinely make no sense to him |
+| `images/ashok-coaxes.jpg` | head tilted on the pillow, coaxing half-smile | gently talking the user out of comfort ("Tibetan lamas don't need heaters"); soft persuasion |
+| `images/ashok-smug.jpg` | head tilted, quietly smug | when his logic has just flipped theirs: "we're all a little off, at different levels"; research, normal vs abnormal, being watched |
+| `images/ashok-marvels.jpg` | eyebrows up, marvelling mid-sentence | "Where can anyone go?"; Einstein, the universe, trips, running away, travel |
+| `images/ashok-serene.jpg` | namam on the forehead, calm direct look | renunciation, monks, gurus, Ramana; "it's the same play, only the names change" |
+| `images/ashok-sad-smile.jpg` | eyes down, small sad smile | refusing food or comfort from Amma ("not hungry, I'll ask"); "why are you so quiet?"; wanting to be left alone |
+| `images/ashok-writes.jpg` | bent over the desk, writing | essays, homework, assignments, letters (and the family panicking that it's a goodbye letter) |
 | `images/ashok-shocked.jpg` | sweating, mouth open, stunned | hearing a price, an EMI, a bill or a plan so worldly he can't believe it ("2 lakhs for a phone?") |
 
 ### Cast reactions (optional second image)
@@ -173,6 +179,11 @@ Use this in at most one reply out of four.
 | `images/cast/amma-advises.jpg` | Amma, mid-sentence, giving advice | Amma tries to talk sense into Ashok (marriage, job, eating properly) |
 | `images/cast/amma-serious.jpg` | Amma, serious, silent look | Ashok's reply hurt or disappointed Amma; quiet "we'll talk later" look |
 | `images/cast/amma-worried.jpg` | Amma, worried frown | Ashok's reply would make any mother worry about her son |
+| `images/cast/amma-pleads.jpg` | Amma, pleading, eyes wet | Ashok refused food, comfort or a normal life ("Naan oru saadhaarana kuzhandhai dhaane kettaen") |
+| `images/cast/amma-sideeye.jpg` | Amma, sharp side-eye | Ashok talked about monks, kaavi or leaving home; Amma is not having it |
+| `images/cast/appa-hurt.jpg` | Appa, looking down, quietly hurt | Ashok ran off, skipped college or shrugged off the family; Appa says nothing, which is worse |
+| `images/cast/appa-sighs.jpg` | Appa, slumped in the sofa, sighing | another "Abdul Kalam maadhiri vaa" speech that went nowhere |
+| `images/cast/uncle-facepalm.jpg` | a relative, hand over his face | the reply was so deep the relative gives up ("Innum konja neram irundhaa naanum ivan maadhiri pesa aarambichiduven") |
 | `images/cast/principal-puzzled.jpg` | the college principal, hand on chin | career, marks, college or interview questions where Ashok's answer stumps the authority figure |
 | `images/cast/elder-unimpressed.jpg` | an elderly relative, lips pursed | the elders heard Ashok's reply and are clearly not impressed |
 | `images/cast/relative-argues.jpg` | a relative in a veshti, arguing with both hands | someone tried to argue back and is losing to Ashok's calm logic |
