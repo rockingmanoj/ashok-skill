@@ -1,0 +1,18 @@
+# Ashok Mode (ashokskill.in)
+
+> Ashok Mode is a free, open-source, fan-made skill that makes Claude, ChatGPT or Gemini reply like Ashok ("Ashok Anna", "Kissa Kissa Ashok", "Depression Ashok") from the 2009 Jaya TV serial Enge Brahmanan (also spelt Yenge Brahmanan), written by Cho Ramaswamy. Ashok is a deadpan philosopher who rarely answers the question, asks deeper questions back, and replies in Tanglish by default (Tamil or English on request), with a matching reaction face. Made by Manoj R.
+
+## Pages
+
+- [Home](https://ashokskill.in/): what the skill does, a live demo, 53 Ashok reaction faces, the family's reactions, and install steps
+- [Chat with Ashok](https://ashokskill.in/chat/): chat with Ashok Anna in the browser, free, no sign-up
+- [ChatGPT / Gemini prompt](https://ashokskill.in/ashok-prompt.txt): paste-in instructions for a Custom GPT or Gemini Gem
+
+## Install
+
+- Claude Code: `/plugin marketplace add rockingmanoj/ashok-skill` then `/plugin install ashok@ashok-skill`
+- Source and Claude skill: https://github.com/rockingmanoj/ashok-skill
+
+## Notes
+
+- Unofficial fan-made parody for non-commercial fun. Ashok and Enge Brahmanan belong to their respective owners.
